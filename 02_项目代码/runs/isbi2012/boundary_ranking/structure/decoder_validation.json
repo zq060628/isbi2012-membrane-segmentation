@@ -1,0 +1,83 @@
+{
+  "arm": "decoder",
+  "training_slices": "1-24",
+  "validation_slices": "26-30",
+  "equal_area": true,
+  "seed": 20261205,
+  "reference": [
+    {
+      "precision": 0.7348311596663493,
+      "dice": 0.7958188815482659,
+      "recall": 0.8726468860177043
+    },
+    {
+      "precision": 0.8783365521736266,
+      "dice": 0.8443419102674348,
+      "recall": 0.8154590418879731
+    },
+    {
+      "precision": 0.9486140083614316,
+      "dice": 0.8252919694537211,
+      "recall": 0.7318399074789411
+    }
+  ],
+  "evaluated_profiles": 18,
+  "selected": {
+    "step": 360,
+    "band": 3,
+    "region": 0.35,
+    "center": 0.0,
+    "cross": 0.0,
+    "guard": -0.0014313651378815573,
+    "precision_gain_stress": -0.00012384000837517561,
+    "eligible": false,
+    "metrics": {
+      "native": {
+        "precision": 0.7387427708619623,
+        "dice": 0.8000381796729924,
+        "recall": 0.8772508085583477
+      },
+      "one_pixel_wider": {
+        "precision": 0.879729525064948,
+        "dice": 0.8456813361349506,
+        "recall": 0.8167542349588098
+      },
+      "two_pixels_wider": {
+        "precision": 0.9469733554533599,
+        "dice": 0.8238606043158395,
+        "recall": 0.7305682086890354
+      }
+    },
+    "checkpoint": "decoder_360.ckpt",
+    "sha256": "3e1f2ba940fdf4ba8a842a4a626a19e5562f4979f6a35ded8a8da41a25b43419"
+  },
+  "without_structure_at_inference": {
+    "step": 360,
+    "band": 3,
+    "region": 0.35,
+    "center": 0.0,
+    "cross": 0.0,
+    "guard": -0.0014313651378815573,
+    "precision_gain_stress": -0.00012384000837517561,
+    "eligible": false,
+    "metrics": {
+      "native": {
+        "precision": 0.7387427708619623,
+        "dice": 0.8000381796729924,
+        "recall": 0.8772508085583477
+      },
+      "one_pixel_wider": {
+        "precision": 0.879729525064948,
+        "dice": 0.8456813361349506,
+        "recall": 0.8167542349588098
+      },
+      "two_pixels_wider": {
+        "precision": 0.9469733554533599,
+        "dice": 0.8238606043158395,
+        "recall": 0.7305682086890354
+      }
+    },
+    "checkpoint": "decoder_360.ckpt",
+    "sha256": "3e1f2ba940fdf4ba8a842a4a626a19e5562f4979f6a35ded8a8da41a25b43419"
+  }
+}

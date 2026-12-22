@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151719">
+    <link rel="icon" type="image/png" sizes="128x128" href="/project-icon.png">
+    <title>Membrane · 电镜膜分割</title>
+    <script type="module" crossorigin src="/assets/index-BPaZUSq2.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-C3jkibpp.css">
+  </head>
+  <body>
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="workspace-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M10 4v16M3 10h7"/></symbol>
+      <symbol id="chart" viewBox="0 0 24 24"><path d="M4 4v15a1 1 0 0 0 1 1h16M9 15v-4m5 4V5m5 10V8"/></symbol>
+      <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="M9 9a3 3 0 0 1 6 .1c0 2.2-3 2.4-3 4.4m0 3v.1"/></symbol>
+      <symbol id="tune" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h4m4 0h10"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="9" cy="18" r="2"/></symbol>
+      <symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8.25" ry="3.25"/><path d="M3.75 5.5v13c0 4.3 16.5 4.3 16.5 0v-13M3.75 12c0 4.3 16.5 4.3 16.5 0"/></symbol>
+      <symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 9.7 5L12 13 2.3 8zM2.5 12l9.5 5 9.5-5m-19 4 9.5 5 9.5-5"/></symbol>
+      <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3.5 7.3 12 12l8.5-4.7M12 12v9.5M8 4.3l8.5 4.9"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.8 4.7a1.5 1.5 0 0 1 2.3-1.3l12 7.3a1.52 1.52 0 0 1 0 2.6l-12 7.3a1.5 1.5 0 0 1-2.3-1.3Z"/></symbol>
+      <symbol id="upload-icon" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+      <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+      <symbol id="scan" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3M3 12h18"/></symbol>
+      <symbol id="pic" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="17" rx="2.5"/><circle cx="9" cy="9.5" r="1.8"/><path d="m5 20 9-9 7 7"/></symbol>
+      <symbol id="pair" viewBox="0 0 24 24"><rect x="2.5" y="4" width="7.5" height="16" rx="1.5"/><rect x="14" y="4" width="7.5" height="16" rx="1.5"/></symbol>
+      <symbol id="split" viewBox="0 0 24 24"><path d="M12 2v20M8 5H4a1.5 1.5 0 0 0-1.5 1.5v11A1.5 1.5 0 0 0 4 19h4m8 0h4a1.5 1.5 0 0 0 1.5-1.5v-11A1.5 1.5 0 0 0 20 5h-4"/></symbol>
+      <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
+      <symbol id="collapse" viewBox="0 0 24 24"><path d="M3 8h5V3m8 0v5h5M8 21v-5H3m18 0h-5v5"/></symbol>
+      <symbol id="crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.25"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></symbol>
+      <symbol id="swipe" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></symbol>
+      <symbol id="cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.35" aria-hidden="true">
+          <path d="M6 12C10 7 21 1 27 3c7 2 12 14 10 21s-13 14-21 13S1 27 3 19c.5-2.6 1.3-4.9 3-7Z"/>
+          <path d="M10.8 14.6c3.4-4 11.2-8.2 15.7-6.1 4.3 2 7.5 11.2 4.3 15.9-3.4 5-10.5 9.1-16.1 6.5C9.4 28.4 6 20.1 10.8 14.6Z"/>
+          <path d="M15.9 17.5c2.4-2.8 6.8-5.1 9.3-2.6 2.6 2.5 2.5 6.6-1.7 9.5-5.5 3.9-11.6-2.1-7.6-6.9Z"/>
+        </svg>
+        <span class="wordmark">Membrane</span>
+        <h1>电镜膜分割</h1>
+      </div>
+      <nav aria-label="主导航">
+        <button id="work-tab" aria-controls="workspace" aria-current="page"><svg><use href="#workspace-icon"/></svg>分割工作台</button>
+        <button id="eval-tab" aria-controls="evaluation"><svg><use href="#chart"/></svg>模型评估</button>
+      </nav>
+      <div class="header-end">
+        <span id="engine-status" role="status">连接推理引擎</span>
+        <button id="guide" aria-label="使用说明" aria-haspopup="dialog"><svg><use href="#help"/></svg><span>使用说明</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section id="workspace" aria-label="分割工作台">
+        <aside class="controls" aria-labelledby="settings-title">
+          <div class="settings">
+            <h2 id="settings-title"><svg><use href="#tune"/></svg>分割设置</h2>
+            <div class="fields">
+              <div class="dataset-controls" id="dataset-controls" hidden>
+                <div class="field">
+                  <div class="field-heading"><label for="dataset-select">数据集</label><span id="dataset-size"></span></div>
+                  <div class="select-wrap">
+                    <svg><use href="#db"/></svg><select id="dataset-select"></select><svg><use href="#down"/></svg>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="slice-select">图像切片</label>
+                  <div class="select-wrap">
+                    <svg><use href="#layers"/></svg><select id="slice-select"></select><svg><use href="#down"/></svg>
+                  </div>
+                </div>
+              </div>
+              <div class="field model-field">
+                <label for="model-select">推理模型</label>
+                <div class="select-wrap">
+                  <svg><use href="#cube"/></svg>
+                  <select id="model-select">
+                    <option value="modelarts">BCE-Dice U-Net</option>
+                    <option value="experimental">双侧边界排序 U-Net</option>
+                  </select>
+                  <svg><use href="#down"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="actions">
+              <button class="run" id="sample" aria-keyshortcuts="Enter" title="运行所选切片 (Enter)">
+                <svg><use href="#play"/></svg><span id="run-text">运行 ISBI 示例</span><kbd aria-hidden="true">↵</kbd>
+              </button>
+              <button class="upload" id="upload" aria-label="上传图像" aria-describedby="file-format">
+                <span><svg><use href="#upload-icon"/></svg>上传图像<span class="drop-hint">或拖放至此</span></span>
+                <small id="file-format">PNG / JPEG · 512 × 512 · ≤ 2 MiB</small>
+              </button>
+              <input id="file" type="file" accept="image/png,image/jpeg,.png,.jpg,.jpeg" hidden>
+            </div>
+          </div>
+
+          <section class="analysis" aria-labelledby="result-title">
+            <h2 id="result-title"><svg><use href="#scan"/></svg>分割结果</h2>
+            <dl class="readout">
+              <div><dt>膜面积占比</dt><dd id="fraction">21.02<small>%</small></dd></div>
+              <div><dt>推理耗时</dt><dd id="latency">—</dd></div>
+            </dl>
+            <figure class="histogram">
+              <figcaption>灰度分布<span><i></i>原图<i></i>膜区</span></figcaption>
+              <canvas id="histogram" width="512" height="122" aria-label="原图和预测膜区的像素灰度直方图"></canvas>
+              <div class="axis" aria-hidden="true"><span>0</span><span>128</span><span>255</span></div>
+            </figure>
+            <a id="download" href="/preview/slice01-mask.png" download="isbi-slice01-modelarts-mask.png">
+              <svg><use href="#save"/></svg>下载掩膜<span>PNG</span>
+            </a>
+          </section>
+        </aside>
+
+        <section id="viewer" class="viewer" aria-label="图像对照">
+          <div class="toolbar">
+            <div class="file-info"><svg><use href="#pic"/></svg><span id="filename" title="ISBI 2012 测试切片 01">ISBI 2012 测试切片 01</span></div>
+            <div class="view-switch modes" role="group" aria-label="对比模式">
+              <button id="pair-view" aria-pressed="true" title="并排查看"><svg><use href="#pair"/></svg>并排</button>
+              <button id="swipe-view" aria-pressed="false" title="拖动分界线对比"><svg><use href="#split"/></svg>滑动对比</button>
+            </div>
+            <div class="zoom-tools" role="group" aria-label="联动缩放">
+              <button id="zoom-out" aria-label="缩小" title="缩小" disabled><svg><use href="#minus"/></svg></button>
+              <button id="zoom-level" aria-label="复位缩放" title="复位缩放与位置">100%</button>
+              <button id="zoom-in" aria-label="放大" title="放大"><svg><use href="#plus"/></svg></button>
+            </div>
+            <button id="focus-view" title="专注模式 (F)" aria-label="专注模式" aria-pressed="false" aria-keyshortcuts="F">
+              <svg><use href="#expand"/></svg><svg><use href="#collapse"/></svg>
+            </button>
+          </div>
+
+          <div class="canvas-area">
+            <div id="inspection" class="inspection" aria-busy="false">
+              <figure class="panel before">
+                <figcaption>
+                  <h3><span aria-hidden="true">A</span><span id="source-title">输入原图</span></h3>
+                  <div class="view-switch" id="source-views" role="group" aria-label="对照视图" hidden>
+                    <button id="image-view" aria-pressed="true">原图</button>
+                    <button id="label-view" aria-pressed="false">标注</button>
+                  </div>
+                </figcaption>
+                <div class="viewport">
+                  <img id="source-image" src="/preview/slice01.png" width="512" height="512" draggable="false" alt="ISBI 2012 电镜测试切片 01">
+                </div>
+                <div class="image-foot">
+                  <span class="resolution">512 × 512 px</span>
+                  <span class="position"><svg><use href="#crosshair"/></svg><span id="coordinates">X — &nbsp; Y —</span></span>
+                </div>
+              </figure>
+              <figure class="panel after">
+                <figcaption>
+                  <h3><span aria-hidden="true">B</span><span>模型预测</span></h3>
+                  <div class="view-switch" role="group" aria-label="结果视图">
+                    <button id="overlay-view" aria-pressed="true">叠加</button>
+                    <button id="mask-view" aria-pressed="false">掩膜</button>
+                    <button id="error-view" aria-pressed="false" title="逐像素对照人工标注" hidden>误差</button>
+                  </div>
+                </figcaption>
+                <div class="viewport">
+                  <img id="result-base" src="/preview/slice01.png" width="512" height="512" draggable="false" alt="">
+                  <img id="result-image" src="/preview/slice01-overlay.png" width="512" height="512" draggable="false" alt="青色为预测膜区域">
+                  <p id="result-placeholder" class="placeholder" hidden></p>
+                </div>
+                <div class="image-foot">
+                  <span id="legend" class="legend">预测膜区</span>
+                  <label id="blend-label" for="blend">叠加强度<input id="blend" type="range" min="0" max="100" value="100"><output for="blend" id="blend-value">100%</output></label>
+                  <div id="error-legend" hidden>
+                    <span>漏检 <b id="missed"></b></span>
+                    <span>误检 <b id="extra"></b></span>
+                    <span title="当前单张切片的 Dice">Dice <b id="slice-dice"></b></span>
+                  </div>
+                </div>
+              </figure>
+              <div class="divider" id="divider" hidden>
+                <div class="handle"><svg><use href="#swipe"/></svg></div>
+                <input id="split-position" aria-label="对比分界线位置" type="range" min="0" max="100" value="50">
+              </div>
+            </div>
+          </div>
+
+          <section class="sequence" id="sequence" aria-label="切片序列" hidden>
+            <div class="sequence-title">
+              <h3><svg><use href="#layers"/></svg>切片序列</h3>
+              <span id="slice-count"></span>
+              <div class="steps">
+                <button id="previous" title="上一张 (←)" aria-label="上一张切片" aria-keyshortcuts="ArrowLeft"><svg><use href="#left"/></svg></button>
+                <button id="next" title="下一张 (→)" aria-label="下一张切片" aria-keyshortcuts="ArrowRight"><svg><use href="#right"/></svg></button>
+              </div>
+            </div>
+            <div class="frames" id="frames"></div>
+          </section>
+        </section>
+      </section>
+
+      <section id="evaluation" aria-labelledby="eval-title" hidden>
+        <div class="eval-header">
+          <h2 id="eval-title">ISBI 2012 逐片平均指标</h2>
+          <div class="view-switch" id="eval-sets" role="group" aria-label="评估数据集"></div>
+        </div>
+        <p id="eval-context">正在读取评估数据…</p>
+        <div id="eval-group" class="field" hidden>
+          <label for="eval-split">评估分组</label><select id="eval-split"></select>
+        </div>
+        <table id="eval-table" aria-labelledby="eval-title" hidden>
+          <thead><tr><th scope="col">模型</th><th scope="col">Dice</th><th scope="col">精确率</th><th scope="col">召回率</th></tr></thead>
+          <tbody id="eval-results"></tbody>
+        </table>
+        <p id="eval-device" hidden></p>
+        <dl class="metrics">
+          <div><dt>Dice</dt><dd>预测膜区和人工标注的重合程度。</dd></div>
+          <div><dt>精确率</dt><dd>模型判为膜的像素中，人工也标为膜的比例。</dd></div>
+          <div><dt>召回率</dt><dd>人工标为膜的像素中，模型成功检出的比例。</dd></div>
+        </dl>
+      </section>
+    </main>
+    <footer class="statusbar">
+      <p id="feedback" role="status" aria-live="polite">当前显示昇腾预览，运行分割后查看本机预测。</p>
+      <span>华为云 ModelArts · 昇腾训练</span>
+      <span><svg><use href="#cpu"/></svg>MindSpore · CPU</span>
+    </footer>
+
+    <dialog id="instructions" aria-labelledby="guide-title">
+      <form method="dialog"><h2 id="guide-title">使用说明</h2><button aria-label="关闭说明" autofocus><svg><use href="#close"/></svg></button></form>
+      <h3>选择切片</h3>
+      <p>从数据集选择一张切片后运行分割，或点击下方缩略图直接推理。切换模型会重新处理当前图像。也可上传单张 512 × 512 的 PNG 或 JPEG，文件不超过 2 MiB。</p>
+      <h3>检查边界</h3>
+      <p>切到“误差”查看当前切片的逐像素对照。蓝色是漏检，橙色是误检，浅灰色是正确检出的膜。下方显示两类错误的像素数和这张图的 Dice。上传图像和 Gerhard Stack 2 没有人工标注。</p>
+      <p>滑动对比时拖动分界线。双击图像放大，再拖动查看局部。调节叠加强度只影响预览，下载的 PNG 始终是模型预测的二值掩膜。</p>
+      <h3>读懂结果</h3>
+      <p>直方图按灰度从暗到亮显示原图与预测膜区的像素数。膜面积占比只描述当前切片，模型评估页显示对应数据集的逐片平均分。</p>
+      <dl class="shortcuts">
+        <div><dt>运行分割</dt><dd><kbd>Enter</kbd></dd></div>
+        <div><dt>切换切片</dt><dd><kbd>←</kbd> <kbd>→</kbd></dd></div>
+        <div><dt>专注模式</dt><dd><kbd>F</kbd></dd></div>
+        <div><dt>复位缩放</dt><dd><kbd>0</kbd></dd></div>
+      </dl>
+    </dialog>
+  </body>
+</html>

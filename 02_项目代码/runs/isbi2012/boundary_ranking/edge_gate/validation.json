@@ -1,0 +1,7169 @@
+{
+  "selected": {
+    "model": "mixed",
+    "blend": 0.65,
+    "margin": 0.0,
+    "cap": 0.06,
+    "trim": 0.0,
+    "eligible": true,
+    "near_delta": [
+      -1202,
+      -964,
+      -283
+    ],
+    "guard": 0.0006960247443323908,
+    "gain": 0.0016080796845481804,
+    "wide_quality_change": -0.0012678409460259443,
+    "metrics": {
+      "native": {
+        "precision": 0.7412040997769396,
+        "dice": 0.8026875685117449,
+        "recall": 0.8801332705141418
+      },
+      "one_pixel_wider": {
+        "precision": 0.880484355519067,
+        "dice": 0.8464044598559791,
+        "recall": 0.8174502597031422
+      },
+      "two_pixels_wider": {
+        "precision": 0.9455303664945849,
+        "dice": 0.8225927633698136,
+        "recall": 0.7294346192673926
+      }
+    },
+    "model_sha256": "3daaac8f1497d301ffe658f35b37081784090fca43281fb568867ab3b6384ac9"
+  },
+  "profiles": [
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -421,
+        -307,
+        -63
+      ],
+      "guard": 0.0002502518809729404,
+      "gain": 0.0005719206501621499,
+      "wide_quality_change": -0.00042486051003631786,
+      "metrics": {
+        "native": {
+          "precision": 0.73962217068943,
+          "dice": 0.8009900283165307,
+          "recall": 0.878294156962798
+        },
+        "one_pixel_wider": {
+          "precision": 0.8799939665378045,
+          "dice": 0.845937936809307,
+          "recall": 0.8170044868397828
+        },
+        "two_pixels_wider": {
+          "precision": 0.9464899078742025,
+          "dice": 0.8234357438058032,
+          "recall": 0.7301882403331098
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1345,
+        -931,
+        -319
+      ],
+      "guard": -0.0022413198388220312,
+      "gain": 0.0027081256897929507,
+      "wide_quality_change": -0.0035310665111796258,
+      "metrics": {
+        "native": {
+          "precision": 0.742210102615374,
+          "dice": 0.8019655147849324,
+          "recall": 0.8770021503824751
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816784446911221,
+          "dice": 0.8453736307119334,
+          "recall": 0.8145129151199878
+        },
+        "two_pixels_wider": {
+          "precision": 0.9471190660419057,
+          "dice": 0.8216632460865616,
+          "recall": 0.7270371421778558
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2267,
+        -1560,
+        -557
+      ],
+      "guard": -0.0047319541335174575,
+      "gain": 0.004846728366669106,
+      "wide_quality_change": -0.006706444097225206,
+      "metrics": {
+        "native": {
+          "precision": 0.7447845058537166,
+          "dice": 0.8029036806812876,
+          "recall": 0.8756640151854418
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833812468065319,
+          "dice": 0.8448076241619761,
+          "recall": 0.8120222808252924
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477221749790805,
+          "dice": 0.8198551459701617,
+          "recall": 0.7238617645918102
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -421,
+        -307,
+        -63
+      ],
+      "guard": 0.0002502518809729404,
+      "gain": 0.0005719206501621499,
+      "wide_quality_change": -0.00042486051003631786,
+      "metrics": {
+        "native": {
+          "precision": 0.73962217068943,
+          "dice": 0.8009900283165307,
+          "recall": 0.878294156962798
+        },
+        "one_pixel_wider": {
+          "precision": 0.8799939665378045,
+          "dice": 0.845937936809307,
+          "recall": 0.8170044868397828
+        },
+        "two_pixels_wider": {
+          "precision": 0.9464899078742025,
+          "dice": 0.8234357438058032,
+          "recall": 0.7301882403331098
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1345,
+        -931,
+        -319
+      ],
+      "guard": -0.0022413198388220312,
+      "gain": 0.0027081256897929507,
+      "wide_quality_change": -0.0035310665111796258,
+      "metrics": {
+        "native": {
+          "precision": 0.742210102615374,
+          "dice": 0.8019655147849324,
+          "recall": 0.8770021503824751
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816784446911221,
+          "dice": 0.8453736307119334,
+          "recall": 0.8145129151199878
+        },
+        "two_pixels_wider": {
+          "precision": 0.9471190660419057,
+          "dice": 0.8216632460865616,
+          "recall": 0.7270371421778558
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2267,
+        -1560,
+        -557
+      ],
+      "guard": -0.0047319541335174575,
+      "gain": 0.004846728366669106,
+      "wide_quality_change": -0.006706444097225206,
+      "metrics": {
+        "native": {
+          "precision": 0.7447845058537166,
+          "dice": 0.8029036806812876,
+          "recall": 0.8756640151854418
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833812468065319,
+          "dice": 0.8448076241619761,
+          "recall": 0.8120222808252924
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477221749790805,
+          "dice": 0.8198551459701617,
+          "recall": 0.7238617645918102
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -421,
+        -307,
+        -63
+      ],
+      "guard": 0.0002502518809729404,
+      "gain": 0.0005719206501621499,
+      "wide_quality_change": -0.00042486051003631786,
+      "metrics": {
+        "native": {
+          "precision": 0.73962217068943,
+          "dice": 0.8009900283165307,
+          "recall": 0.878294156962798
+        },
+        "one_pixel_wider": {
+          "precision": 0.8799939665378045,
+          "dice": 0.845937936809307,
+          "recall": 0.8170044868397828
+        },
+        "two_pixels_wider": {
+          "precision": 0.9464899078742025,
+          "dice": 0.8234357438058032,
+          "recall": 0.7301882403331098
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1345,
+        -931,
+        -319
+      ],
+      "guard": -0.0022413198388220312,
+      "gain": 0.0027081256897929507,
+      "wide_quality_change": -0.0035310665111796258,
+      "metrics": {
+        "native": {
+          "precision": 0.742210102615374,
+          "dice": 0.8019655147849324,
+          "recall": 0.8770021503824751
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816784446911221,
+          "dice": 0.8453736307119334,
+          "recall": 0.8145129151199878
+        },
+        "two_pixels_wider": {
+          "precision": 0.9471190660419057,
+          "dice": 0.8216632460865616,
+          "recall": 0.7270371421778558
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2267,
+        -1560,
+        -557
+      ],
+      "guard": -0.0047319541335174575,
+      "gain": 0.004846728366669106,
+      "wide_quality_change": -0.006706444097225206,
+      "metrics": {
+        "native": {
+          "precision": 0.7447845058537166,
+          "dice": 0.8029036806812876,
+          "recall": 0.8756640151854418
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833812468065319,
+          "dice": 0.8448076241619761,
+          "recall": 0.8120222808252924
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477221749790805,
+          "dice": 0.8198551459701617,
+          "recall": 0.7238617645918102
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -244,
+        -153,
+        -29
+      ],
+      "guard": 0.0001395292584897012,
+      "gain": 0.00035194567298257873,
+      "wide_quality_change": -0.00020236773046633516,
+      "metrics": {
+        "native": {
+          "precision": 0.7393028864481731,
+          "dice": 0.8006438137691652,
+          "recall": 0.8779137695398227
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798733008247023,
+          "dice": 0.8458226486780367,
+          "recall": 0.8168937642172995
+        },
+        "two_pixels_wider": {
+          "precision": 0.9467436224563185,
+          "dice": 0.8236582365853732,
+          "recall": 0.73038684353061
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1162,
+        -801,
+        -287
+      ],
+      "guard": -0.0022847162577658287,
+      "gain": 0.0025218399798871416,
+      "wide_quality_change": -0.0033279207707721525,
+      "metrics": {
+        "native": {
+          "precision": 0.7418809614440681,
+          "dice": 0.8016063306805794,
+          "recall": 0.8766039922098414
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816350144426164,
+          "dice": 0.8453302949460945,
+          "recall": 0.814469518701044
+        },
+        "two_pixels_wider": {
+          "precision": 0.9473843702858238,
+          "dice": 0.82189309573037,
+          "recall": 0.7272402879182632
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2082,
+        -1416,
+        -530
+      ],
+      "guard": -0.004803573141227591,
+      "gain": 0.004637433439688143,
+      "wide_quality_change": -0.00650447004221677,
+      "metrics": {
+        "native": {
+          "precision": 0.744443117708798,
+          "dice": 0.8025332224990347,
+          "recall": 0.8752564003570737
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833040450974885,
+          "dice": 0.8447334117684147,
+          "recall": 0.8119506618175822
+        },
+        "two_pixels_wider": {
+          "precision": 0.947983420128201,
+          "dice": 0.8200826180113895,
+          "recall": 0.7240637386468186
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -244,
+        -153,
+        -29
+      ],
+      "guard": 0.0001395292584897012,
+      "gain": 0.00035194567298257873,
+      "wide_quality_change": -0.00020236773046633516,
+      "metrics": {
+        "native": {
+          "precision": 0.7393028864481731,
+          "dice": 0.8006438137691652,
+          "recall": 0.8779137695398227
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798733008247023,
+          "dice": 0.8458226486780367,
+          "recall": 0.8168937642172995
+        },
+        "two_pixels_wider": {
+          "precision": 0.9467436224563185,
+          "dice": 0.8236582365853732,
+          "recall": 0.73038684353061
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1162,
+        -801,
+        -287
+      ],
+      "guard": -0.0022847162577658287,
+      "gain": 0.0025218399798871416,
+      "wide_quality_change": -0.0033279207707721525,
+      "metrics": {
+        "native": {
+          "precision": 0.7418809614440681,
+          "dice": 0.8016063306805794,
+          "recall": 0.8766039922098414
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816350144426164,
+          "dice": 0.8453302949460945,
+          "recall": 0.814469518701044
+        },
+        "two_pixels_wider": {
+          "precision": 0.9473843702858238,
+          "dice": 0.82189309573037,
+          "recall": 0.7272402879182632
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2082,
+        -1416,
+        -530
+      ],
+      "guard": -0.004803573141227591,
+      "gain": 0.004637433439688143,
+      "wide_quality_change": -0.00650447004221677,
+      "metrics": {
+        "native": {
+          "precision": 0.744443117708798,
+          "dice": 0.8025332224990347,
+          "recall": 0.8752564003570737
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833040450974885,
+          "dice": 0.8447334117684147,
+          "recall": 0.8119506618175822
+        },
+        "two_pixels_wider": {
+          "precision": 0.947983420128201,
+          "dice": 0.8200826180113895,
+          "recall": 0.7240637386468186
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -244,
+        -153,
+        -29
+      ],
+      "guard": 0.0001395292584897012,
+      "gain": 0.00035194567298257873,
+      "wide_quality_change": -0.00020236773046633516,
+      "metrics": {
+        "native": {
+          "precision": 0.7393028864481731,
+          "dice": 0.8006438137691652,
+          "recall": 0.8779137695398227
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798733008247023,
+          "dice": 0.8458226486780367,
+          "recall": 0.8168937642172995
+        },
+        "two_pixels_wider": {
+          "precision": 0.9467436224563185,
+          "dice": 0.8236582365853732,
+          "recall": 0.73038684353061
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1162,
+        -801,
+        -287
+      ],
+      "guard": -0.0022847162577658287,
+      "gain": 0.0025218399798871416,
+      "wide_quality_change": -0.0033279207707721525,
+      "metrics": {
+        "native": {
+          "precision": 0.7418809614440681,
+          "dice": 0.8016063306805794,
+          "recall": 0.8766039922098414
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816350144426164,
+          "dice": 0.8453302949460945,
+          "recall": 0.814469518701044
+        },
+        "two_pixels_wider": {
+          "precision": 0.9473843702858238,
+          "dice": 0.82189309573037,
+          "recall": 0.7272402879182632
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2082,
+        -1416,
+        -530
+      ],
+      "guard": -0.004803573141227591,
+      "gain": 0.004637433439688143,
+      "wide_quality_change": -0.00650447004221677,
+      "metrics": {
+        "native": {
+          "precision": 0.744443117708798,
+          "dice": 0.8025332224990347,
+          "recall": 0.8752564003570737
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833040450974885,
+          "dice": 0.8447334117684147,
+          "recall": 0.8119506618175822
+        },
+        "two_pixels_wider": {
+          "precision": 0.947983420128201,
+          "dice": 0.8200826180113895,
+          "recall": 0.7240637386468186
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        40,
+        42,
+        11
+      ],
+      "guard": -3.2627486980185694e-05,
+      "gain": -2.6882537564998366e-05,
+      "wide_quality_change": 7.640639100225943e-05,
+      "metrics": {
+        "native": {
+          "precision": 0.7387164475829985,
+          "dice": 0.800009104841062,
+          "recall": 0.8772181810713675
+        },
+        "one_pixel_wider": {
+          "precision": 0.8797020832687817,
+          "dice": 0.8456550448006102,
+          "recall": 0.8167288865499165
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470737346291351,
+          "dice": 0.8239473365635283,
+          "recall": 0.7306446150800376
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -914,
+        -630,
+        -229
+      ],
+      "guard": -0.002386451006607615,
+      "gain": 0.0021989311529310163,
+      "wide_quality_change": -0.0031233243976739322,
+      "metrics": {
+        "native": {
+          "precision": 0.7413399523192117,
+          "dice": 0.8010230103358834,
+          "recall": 0.8759676575245633
+        },
+        "one_pixel_wider": {
+          "precision": 0.8815302059135606,
+          "dice": 0.845227369529957,
+          "recall": 0.8143677839522022
+        },
+        "two_pixels_wider": {
+          "precision": 0.9476485808087606,
+          "dice": 0.8221234091524261,
+          "recall": 0.7274448842913614
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1832,
+        -1245,
+        -487
+      ],
+      "guard": -0.004894632519136244,
+      "gain": 0.00434058611922894,
+      "wide_quality_change": -0.006263279439382763,
+      "metrics": {
+        "native": {
+          "precision": 0.743941226366458,
+          "dice": 0.8019916932246597,
+          "recall": 0.8746649704777498
+        },
+        "one_pixel_wider": {
+          "precision": 0.8832122417989101,
+          "dice": 0.8446422309759303,
+          "recall": 0.8118596024396736
+        },
+        "two_pixels_wider": {
+          "precision": 0.9482961981098652,
+          "dice": 0.8203546172000304,
+          "recall": 0.7243049292496526
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        40,
+        42,
+        11
+      ],
+      "guard": -3.2627486980185694e-05,
+      "gain": -2.6882537564998366e-05,
+      "wide_quality_change": 7.640639100225943e-05,
+      "metrics": {
+        "native": {
+          "precision": 0.7387164475829985,
+          "dice": 0.800009104841062,
+          "recall": 0.8772181810713675
+        },
+        "one_pixel_wider": {
+          "precision": 0.8797020832687817,
+          "dice": 0.8456550448006102,
+          "recall": 0.8167288865499165
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470737346291351,
+          "dice": 0.8239473365635283,
+          "recall": 0.7306446150800376
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -914,
+        -630,
+        -229
+      ],
+      "guard": -0.002386451006607615,
+      "gain": 0.0021989311529310163,
+      "wide_quality_change": -0.0031233243976739322,
+      "metrics": {
+        "native": {
+          "precision": 0.7413399523192117,
+          "dice": 0.8010230103358834,
+          "recall": 0.8759676575245633
+        },
+        "one_pixel_wider": {
+          "precision": 0.8815302059135606,
+          "dice": 0.845227369529957,
+          "recall": 0.8143677839522022
+        },
+        "two_pixels_wider": {
+          "precision": 0.9476485808087606,
+          "dice": 0.8221234091524261,
+          "recall": 0.7274448842913614
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1832,
+        -1245,
+        -487
+      ],
+      "guard": -0.004894632519136244,
+      "gain": 0.00434058611922894,
+      "wide_quality_change": -0.006263279439382763,
+      "metrics": {
+        "native": {
+          "precision": 0.743941226366458,
+          "dice": 0.8019916932246597,
+          "recall": 0.8746649704777498
+        },
+        "one_pixel_wider": {
+          "precision": 0.8832122417989101,
+          "dice": 0.8446422309759303,
+          "recall": 0.8118596024396736
+        },
+        "two_pixels_wider": {
+          "precision": 0.9482961981098652,
+          "dice": 0.8203546172000304,
+          "recall": 0.7243049292496526
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        40,
+        42,
+        11
+      ],
+      "guard": -3.2627486980185694e-05,
+      "gain": -2.6882537564998366e-05,
+      "wide_quality_change": 7.640639100225943e-05,
+      "metrics": {
+        "native": {
+          "precision": 0.7387164475829985,
+          "dice": 0.800009104841062,
+          "recall": 0.8772181810713675
+        },
+        "one_pixel_wider": {
+          "precision": 0.8797020832687817,
+          "dice": 0.8456550448006102,
+          "recall": 0.8167288865499165
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470737346291351,
+          "dice": 0.8239473365635283,
+          "recall": 0.7306446150800376
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -914,
+        -630,
+        -229
+      ],
+      "guard": -0.002386451006607615,
+      "gain": 0.0021989311529310163,
+      "wide_quality_change": -0.0031233243976739322,
+      "metrics": {
+        "native": {
+          "precision": 0.7413399523192117,
+          "dice": 0.8010230103358834,
+          "recall": 0.8759676575245633
+        },
+        "one_pixel_wider": {
+          "precision": 0.8815302059135606,
+          "dice": 0.845227369529957,
+          "recall": 0.8143677839522022
+        },
+        "two_pixels_wider": {
+          "precision": 0.9476485808087606,
+          "dice": 0.8221234091524261,
+          "recall": 0.7274448842913614
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1832,
+        -1245,
+        -487
+      ],
+      "guard": -0.004894632519136244,
+      "gain": 0.00434058611922894,
+      "wide_quality_change": -0.006263279439382763,
+      "metrics": {
+        "native": {
+          "precision": 0.743941226366458,
+          "dice": 0.8019916932246597,
+          "recall": 0.8746649704777498
+        },
+        "one_pixel_wider": {
+          "precision": 0.8832122417989101,
+          "dice": 0.8446422309759303,
+          "recall": 0.8118596024396736
+        },
+        "two_pixels_wider": {
+          "precision": 0.9482961981098652,
+          "dice": 0.8203546172000304,
+          "recall": 0.7243049292496526
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -977,
+        -690,
+        -129
+      ],
+      "guard": 0.0003895144357402014,
+      "gain": 0.0011578613765625967,
+      "wide_quality_change": -0.0011112487391926607,
+      "metrics": {
+        "native": {
+          "precision": 0.7406454175032076,
+          "dice": 0.8020963030884006,
+          "recall": 0.8795044518787547
+        },
+        "one_pixel_wider": {
+          "precision": 0.8801426011768279,
+          "dice": 0.8460813923124275,
+          "recall": 0.81714374939455
+        },
+        "two_pixels_wider": {
+          "precision": 0.945710348553674,
+          "dice": 0.8227493555766469,
+          "recall": 0.7295735697916553
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1899,
+        -1325,
+        -374
+      ],
+      "guard": -0.0021092532886290982,
+      "gain": 0.0032609056244581325,
+      "wide_quality_change": -0.004189791527645204,
+      "metrics": {
+        "native": {
+          "precision": 0.7431744300368763,
+          "dice": 0.8030060794613538,
+          "recall": 0.8781380701092303
+        },
+        "one_pixel_wider": {
+          "precision": 0.8818196771389502,
+          "dice": 0.8455097971319339,
+          "recall": 0.8146449816701807
+        },
+        "two_pixels_wider": {
+          "precision": 0.9462798248397114,
+          "dice": 0.820926192631425,
+          "recall": 0.7263784171613902
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2819,
+        -1964,
+        -615
+      ],
+      "guard": -0.0045887414943383,
+      "gain": 0.005406417797835461,
+      "wide_quality_change": -0.0073741121812834765,
+      "metrics": {
+        "native": {
+          "precision": 0.745742481204789,
+          "dice": 0.8039351648470431,
+          "recall": 0.8767872487714647
+        },
+        "one_pixel_wider": {
+          "precision": 0.8835426503177921,
+          "dice": 0.8449593125941351,
+          "recall": 0.8121654934644715
+        },
+        "two_pixels_wider": {
+          "precision": 0.946871577663712,
+          "dice": 0.8191081379843951,
+          "recall": 0.7231940965077519
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1009,
+        -704,
+        -134
+      ],
+      "guard": 0.0004116227387898075,
+      "gain": 0.0012140673151214143,
+      "wide_quality_change": -0.0011246971912758363,
+      "metrics": {
+        "native": {
+          "precision": 0.7407321352369841,
+          "dice": 0.8021867076488085,
+          "recall": 0.8795988706785869
+        },
+        "one_pixel_wider": {
+          "precision": 0.8801682953201689,
+          "dice": 0.8461051590419771,
+          "recall": 0.8171658576975996
+        },
+        "two_pixels_wider": {
+          "precision": 0.9456942897140858,
+          "dice": 0.8227359071245637,
+          "recall": 0.7295620017426068
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1936,
+        -1346,
+        -374
+      ],
+      "guard": -0.002076090834054689,
+      "gain": 0.003327077348150742,
+      "wide_quality_change": -0.004208300406122745,
+      "metrics": {
+        "native": {
+          "precision": 0.7432680388167342,
+          "dice": 0.8031034341008061,
+          "recall": 0.8782394828942353
+        },
+        "one_pixel_wider": {
+          "precision": 0.8818584118064775,
+          "dice": 0.8455455297625255,
+          "recall": 0.8146781441247551
+        },
+        "two_pixels_wider": {
+          "precision": 0.9462540017280265,
+          "dice": 0.8209046300156102,
+          "recall": 0.7263599082829126
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2854,
+        -1977,
+        -617
+      ],
+      "guard": -0.004577687342813497,
+      "gain": 0.005458325402299513,
+      "wide_quality_change": -0.007390307449951283,
+      "metrics": {
+        "native": {
+          "precision": 0.7458333195126012,
+          "dice": 0.8040294092092107,
+          "recall": 0.8768851645638833
+        },
+        "one_pixel_wider": {
+          "precision": 0.883555627218908,
+          "dice": 0.8449712511998554,
+          "recall": 0.8121765476159963
+        },
+        "two_pixels_wider": {
+          "precision": 0.946848868086759,
+          "dice": 0.8190892309462502,
+          "recall": 0.7231779012390841
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1009,
+        -704,
+        -134
+      ],
+      "guard": 0.0004116227387898075,
+      "gain": 0.0012140673151214143,
+      "wide_quality_change": -0.0011246971912758363,
+      "metrics": {
+        "native": {
+          "precision": 0.7407321352369841,
+          "dice": 0.8021867076488085,
+          "recall": 0.8795988706785869
+        },
+        "one_pixel_wider": {
+          "precision": 0.8801682953201689,
+          "dice": 0.8461051590419771,
+          "recall": 0.8171658576975996
+        },
+        "two_pixels_wider": {
+          "precision": 0.9456942897140858,
+          "dice": 0.8227359071245637,
+          "recall": 0.7295620017426068
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1936,
+        -1346,
+        -374
+      ],
+      "guard": -0.002076090834054689,
+      "gain": 0.003327077348150742,
+      "wide_quality_change": -0.004208300406122745,
+      "metrics": {
+        "native": {
+          "precision": 0.7432680388167342,
+          "dice": 0.8031034341008061,
+          "recall": 0.8782394828942353
+        },
+        "one_pixel_wider": {
+          "precision": 0.8818584118064775,
+          "dice": 0.8455455297625255,
+          "recall": 0.8146781441247551
+        },
+        "two_pixels_wider": {
+          "precision": 0.9462540017280265,
+          "dice": 0.8209046300156102,
+          "recall": 0.7263599082829126
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2854,
+        -1977,
+        -617
+      ],
+      "guard": -0.004577687342813497,
+      "gain": 0.005458325402299513,
+      "wide_quality_change": -0.007390307449951283,
+      "metrics": {
+        "native": {
+          "precision": 0.7458333195126012,
+          "dice": 0.8040294092092107,
+          "recall": 0.8768851645638833
+        },
+        "one_pixel_wider": {
+          "precision": 0.883555627218908,
+          "dice": 0.8449712511998554,
+          "recall": 0.8121765476159963
+        },
+        "two_pixels_wider": {
+          "precision": 0.946848868086759,
+          "dice": 0.8190892309462502,
+          "recall": 0.7231779012390841
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -812,
+        -578,
+        -105
+      ],
+      "guard": 0.0003567786067427692,
+      "gain": 0.0010001908742334198,
+      "wide_quality_change": -0.0008937843961002168,
+      "metrics": {
+        "native": {
+          "precision": 0.7403586769272807,
+          "dice": 0.8017850599630606,
+          "recall": 0.8791628055706765
+        },
+        "one_pixel_wider": {
+          "precision": 0.8801140007480963,
+          "dice": 0.8460507450169917,
+          "recall": 0.8171110135655526
+        },
+        "two_pixels_wider": {
+          "precision": 0.9459572254949864,
+          "dice": 0.8229668199197393,
+          "recall": 0.729768398563255
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1750,
+        -1196,
+        -341
+      ],
+      "guard": -0.0021625024752868205,
+      "gain": 0.0031046995180245562,
+      "wide_quality_change": -0.004013638933059505,
+      "metrics": {
+        "native": {
+          "precision": 0.7429152021198746,
+          "dice": 0.8027232561765436,
+          "recall": 0.8778250830370655
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817664928430847,
+          "dice": 0.8454566811956175,
+          "recall": 0.814591732483523
+        },
+        "two_pixels_wider": {
+          "precision": 0.9465039124480381,
+          "dice": 0.82112316882549,
+          "recall": 0.7265545697559759
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2671,
+        -1823,
+        -580
+      ],
+      "guard": -0.004671182349053837,
+      "gain": 0.005226658371956072,
+      "wide_quality_change": -0.007205588007873298,
+      "metrics": {
+        "native": {
+          "precision": 0.7454710414780379,
+          "dice": 0.8036423665684149,
+          "recall": 0.876468200731231
+        },
+        "one_pixel_wider": {
+          "precision": 0.8834545711927845,
+          "dice": 0.8448742800730876,
+          "recall": 0.812083052609756
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470860733806556,
+          "dice": 0.8192966178617705,
+          "recall": 0.7233626206811621
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -812,
+        -578,
+        -105
+      ],
+      "guard": 0.0003567786067427692,
+      "gain": 0.0010001908742334198,
+      "wide_quality_change": -0.0008937843961002168,
+      "metrics": {
+        "native": {
+          "precision": 0.7403586769272807,
+          "dice": 0.8017850599630606,
+          "recall": 0.8791628055706765
+        },
+        "one_pixel_wider": {
+          "precision": 0.8801140007480963,
+          "dice": 0.8460507450169917,
+          "recall": 0.8171110135655526
+        },
+        "two_pixels_wider": {
+          "precision": 0.9459572254949864,
+          "dice": 0.8229668199197393,
+          "recall": 0.729768398563255
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1750,
+        -1196,
+        -341
+      ],
+      "guard": -0.0021625024752868205,
+      "gain": 0.0031046995180245562,
+      "wide_quality_change": -0.004013638933059505,
+      "metrics": {
+        "native": {
+          "precision": 0.7429152021198746,
+          "dice": 0.8027232561765436,
+          "recall": 0.8778250830370655
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817664928430847,
+          "dice": 0.8454566811956175,
+          "recall": 0.814591732483523
+        },
+        "two_pixels_wider": {
+          "precision": 0.9465039124480381,
+          "dice": 0.82112316882549,
+          "recall": 0.7265545697559759
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2671,
+        -1823,
+        -580
+      ],
+      "guard": -0.004671182349053837,
+      "gain": 0.005226658371956072,
+      "wide_quality_change": -0.007205588007873298,
+      "metrics": {
+        "native": {
+          "precision": 0.7454710414780379,
+          "dice": 0.8036423665684149,
+          "recall": 0.876468200731231
+        },
+        "one_pixel_wider": {
+          "precision": 0.8834545711927845,
+          "dice": 0.8448742800730876,
+          "recall": 0.812083052609756
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470860733806556,
+          "dice": 0.8192966178617705,
+          "recall": 0.7233626206811621
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -812,
+        -578,
+        -105
+      ],
+      "guard": 0.0003567786067427692,
+      "gain": 0.0010001908742334198,
+      "wide_quality_change": -0.0008937843961002168,
+      "metrics": {
+        "native": {
+          "precision": 0.7403586769272807,
+          "dice": 0.8017850599630606,
+          "recall": 0.8791628055706765
+        },
+        "one_pixel_wider": {
+          "precision": 0.8801140007480963,
+          "dice": 0.8460507450169917,
+          "recall": 0.8171110135655526
+        },
+        "two_pixels_wider": {
+          "precision": 0.9459572254949864,
+          "dice": 0.8229668199197393,
+          "recall": 0.729768398563255
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1750,
+        -1196,
+        -341
+      ],
+      "guard": -0.0021625024752868205,
+      "gain": 0.0031046995180245562,
+      "wide_quality_change": -0.004013638933059505,
+      "metrics": {
+        "native": {
+          "precision": 0.7429152021198746,
+          "dice": 0.8027232561765436,
+          "recall": 0.8778250830370655
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817664928430847,
+          "dice": 0.8454566811956175,
+          "recall": 0.814591732483523
+        },
+        "two_pixels_wider": {
+          "precision": 0.9465039124480381,
+          "dice": 0.82112316882549,
+          "recall": 0.7265545697559759
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2671,
+        -1823,
+        -580
+      ],
+      "guard": -0.004671182349053837,
+      "gain": 0.005226658371956072,
+      "wide_quality_change": -0.007205588007873298,
+      "metrics": {
+        "native": {
+          "precision": 0.7454710414780379,
+          "dice": 0.8036423665684149,
+          "recall": 0.876468200731231
+        },
+        "one_pixel_wider": {
+          "precision": 0.8834545711927845,
+          "dice": 0.8448742800730876,
+          "recall": 0.812083052609756
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470860733806556,
+          "dice": 0.8192966178617705,
+          "recall": 0.7233626206811621
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -523,
+        -303,
+        -38
+      ],
+      "guard": 0.00015180418992222222,
+      "gain": 0.0006085127244193078,
+      "wide_quality_change": -0.0005621207917079207,
+      "metrics": {
+        "native": {
+          "precision": 0.739800017405617,
+          "dice": 0.8011803490223454,
+          "recall": 0.8785000791762458
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798893039701319,
+          "dice": 0.8458366415883016,
+          "recall": 0.816906039148732
+        },
+        "two_pixels_wider": {
+          "precision": 0.9463348259275248,
+          "dice": 0.8232984835241316,
+          "recall": 0.7300647254571997
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1451,
+        -946,
+        -297
+      ],
+      "guard": -0.0022868690096800037,
+      "gain": 0.0027816768382676327,
+      "wide_quality_change": -0.0036607645145031453,
+      "metrics": {
+        "native": {
+          "precision": 0.7423986502612777,
+          "dice": 0.8021660084298932,
+          "recall": 0.8772170854837089
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816369993421678,
+          "dice": 0.8453301448614405,
+          "recall": 0.8144673659491298
+        },
+        "two_pixels_wider": {
+          "precision": 0.9469610149236226,
+          "dice": 0.8215209992454844,
+          "recall": 0.7269074441745322
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2374,
+        -1585,
+        -535
+      ],
+      "guard": -0.004773186579091537,
+      "gain": 0.004902028481911125,
+      "wide_quality_change": -0.006865586076126418,
+      "metrics": {
+        "native": {
+          "precision": 0.7449370615631281,
+          "dice": 0.8030655686343898,
+          "recall": 0.8758374562082685
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833392913276044,
+          "dice": 0.844766071340425,
+          "recall": 0.8119810483797183
+        },
+        "two_pixels_wider": {
+          "precision": 0.9475231605845185,
+          "dice": 0.8196785793955422,
+          "recall": 0.723702622612909
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -523,
+        -303,
+        -38
+      ],
+      "guard": 0.00015180418992222222,
+      "gain": 0.0006085127244193078,
+      "wide_quality_change": -0.0005621207917079207,
+      "metrics": {
+        "native": {
+          "precision": 0.739800017405617,
+          "dice": 0.8011803490223454,
+          "recall": 0.8785000791762458
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798893039701319,
+          "dice": 0.8458366415883016,
+          "recall": 0.816906039148732
+        },
+        "two_pixels_wider": {
+          "precision": 0.9463348259275248,
+          "dice": 0.8232984835241316,
+          "recall": 0.7300647254571997
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1451,
+        -946,
+        -297
+      ],
+      "guard": -0.0022868690096800037,
+      "gain": 0.0027816768382676327,
+      "wide_quality_change": -0.0036607645145031453,
+      "metrics": {
+        "native": {
+          "precision": 0.7423986502612777,
+          "dice": 0.8021660084298932,
+          "recall": 0.8772170854837089
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816369993421678,
+          "dice": 0.8453301448614405,
+          "recall": 0.8144673659491298
+        },
+        "two_pixels_wider": {
+          "precision": 0.9469610149236226,
+          "dice": 0.8215209992454844,
+          "recall": 0.7269074441745322
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2374,
+        -1585,
+        -535
+      ],
+      "guard": -0.004773186579091537,
+      "gain": 0.004902028481911125,
+      "wide_quality_change": -0.006865586076126418,
+      "metrics": {
+        "native": {
+          "precision": 0.7449370615631281,
+          "dice": 0.8030655686343898,
+          "recall": 0.8758374562082685
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833392913276044,
+          "dice": 0.844766071340425,
+          "recall": 0.8119810483797183
+        },
+        "two_pixels_wider": {
+          "precision": 0.9475231605845185,
+          "dice": 0.8196785793955422,
+          "recall": 0.723702622612909
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -523,
+        -303,
+        -38
+      ],
+      "guard": 0.00015180418992222222,
+      "gain": 0.0006085127244193078,
+      "wide_quality_change": -0.0005621207917079207,
+      "metrics": {
+        "native": {
+          "precision": 0.739800017405617,
+          "dice": 0.8011803490223454,
+          "recall": 0.8785000791762458
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798893039701319,
+          "dice": 0.8458366415883016,
+          "recall": 0.816906039148732
+        },
+        "two_pixels_wider": {
+          "precision": 0.9463348259275248,
+          "dice": 0.8232984835241316,
+          "recall": 0.7300647254571997
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1451,
+        -946,
+        -297
+      ],
+      "guard": -0.0022868690096800037,
+      "gain": 0.0027816768382676327,
+      "wide_quality_change": -0.0036607645145031453,
+      "metrics": {
+        "native": {
+          "precision": 0.7423986502612777,
+          "dice": 0.8021660084298932,
+          "recall": 0.8772170854837089
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816369993421678,
+          "dice": 0.8453301448614405,
+          "recall": 0.8144673659491298
+        },
+        "two_pixels_wider": {
+          "precision": 0.9469610149236226,
+          "dice": 0.8215209992454844,
+          "recall": 0.7269074441745322
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2374,
+        -1585,
+        -535
+      ],
+      "guard": -0.004773186579091537,
+      "gain": 0.004902028481911125,
+      "wide_quality_change": -0.006865586076126418,
+      "metrics": {
+        "native": {
+          "precision": 0.7449370615631281,
+          "dice": 0.8030655686343898,
+          "recall": 0.8758374562082685
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833392913276044,
+          "dice": 0.844766071340425,
+          "recall": 0.8119810483797183
+        },
+        "two_pixels_wider": {
+          "precision": 0.9475231605845185,
+          "dice": 0.8196785793955422,
+          "recall": 0.723702622612909
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1689,
+        -1107,
+        -146
+      ],
+      "guard": 0.00011962530908282698,
+      "gain": 0.0014532075495293784,
+      "wide_quality_change": -0.00237752085438403,
+      "metrics": {
+        "native": {
+          "precision": 0.7415078946791495,
+          "dice": 0.8030234252458538,
+          "recall": 0.8805087859042822
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798708163468195,
+          "dice": 0.8458112449116859,
+          "recall": 0.8168738602678927
+        },
+        "two_pixels_wider": {
+          "precision": 0.9442723417428773,
+          "dice": 0.8214830834614555,
+          "recall": 0.7284398890641148
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2603,
+        -1739,
+        -392
+      ],
+      "guard": -0.0023986309083315893,
+      "gain": 0.0035423070215177543,
+      "wide_quality_change": -0.005322367915345461,
+      "metrics": {
+        "native": {
+          "precision": 0.7440240232255502,
+          "dice": 0.8039172405817631,
+          "recall": 0.8791223924684095
+        },
+        "one_pixel_wider": {
+          "precision": 0.8815328867443956,
+          "dice": 0.8452223799004104,
+          "recall": 0.8143556040504782
+        },
+        "two_pixels_wider": {
+          "precision": 0.9448447338693354,
+          "dice": 0.8196618328025863,
+          "recall": 0.7252458407736899
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3514,
+        -2339,
+        -611
+      ],
+      "guard": -0.005041856763505215,
+      "gain": 0.005540648556509986,
+      "wide_quality_change": -0.008569227758095543,
+      "metrics": {
+        "native": {
+          "precision": 0.7464788188882286,
+          "dice": 0.8047212117783815,
+          "recall": 0.8776309472214289
+        },
+        "one_pixel_wider": {
+          "precision": 0.8830747741517015,
+          "dice": 0.844500050086627,
+          "recall": 0.8117123781953046
+        },
+        "two_pixels_wider": {
+          "precision": 0.9453419861272077,
+          "dice": 0.8177679687950485,
+          "recall": 0.7219989809309398
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -2131,
+        -1390,
+        -156
+      ],
+      "guard": -5.6177099882148696e-05,
+      "gain": 0.001614995613363368,
+      "wide_quality_change": -0.0031763734037030256,
+      "metrics": {
+        "native": {
+          "precision": 0.7420228272335794,
+          "dice": 0.8035767214931531,
+          "recall": 0.8811106163958524
+        },
+        "one_pixel_wider": {
+          "precision": 0.8796794599200576,
+          "dice": 0.8456283574273289,
+          "recall": 0.8166980578589277
+        },
+        "two_pixels_wider": {
+          "precision": 0.9433576404733872,
+          "dice": 0.8206842309121365,
+          "recall": 0.727728503457098
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -3054,
+        -2010,
+        -375
+      ],
+      "guard": -0.0026475659075133606,
+      "gain": 0.0036428962262647357,
+      "wide_quality_change": -0.006092146377938312,
+      "metrics": {
+        "native": {
+          "precision": 0.7444913322846987,
+          "dice": 0.80441448349635,
+          "recall": 0.879656342046107
+        },
+        "one_pixel_wider": {
+          "precision": 0.881266756094741,
+          "dice": 0.844965706528147,
+          "recall": 0.8141066690512965
+        },
+        "two_pixels_wider": {
+          "precision": 0.9438394885631711,
+          "dice": 0.8187913328001326,
+          "recall": 0.7244760623110971
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -4013,
+        -2608,
+        -576
+      ],
+      "guard": -0.005298282596686521,
+      "gain": 0.005682323472293416,
+      "wide_quality_change": -0.009399309356123542,
+      "metrics": {
+        "native": {
+          "precision": 0.74703027896486,
+          "dice": 0.805308922859133,
+          "recall": 0.8782637386240534
+        },
+        "one_pixel_wider": {
+          "precision": 0.8828066639066371,
+          "dice": 0.8442385995113033,
+          "recall": 0.8114559523621233
+        },
+        "two_pixels_wider": {
+          "precision": 0.9442626357556992,
+          "dice": 0.816831196150727,
+          "recall": 0.7211688993329118
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -2131,
+        -1390,
+        -156
+      ],
+      "guard": -5.6177099882148696e-05,
+      "gain": 0.001614995613363368,
+      "wide_quality_change": -0.0031763734037030256,
+      "metrics": {
+        "native": {
+          "precision": 0.7420228272335794,
+          "dice": 0.8035767214931531,
+          "recall": 0.8811106163958524
+        },
+        "one_pixel_wider": {
+          "precision": 0.8796794599200576,
+          "dice": 0.8456283574273289,
+          "recall": 0.8166980578589277
+        },
+        "two_pixels_wider": {
+          "precision": 0.9433576404733872,
+          "dice": 0.8206842309121365,
+          "recall": 0.727728503457098
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -3054,
+        -2010,
+        -375
+      ],
+      "guard": -0.0026475659075133606,
+      "gain": 0.0036428962262647357,
+      "wide_quality_change": -0.006092146377938312,
+      "metrics": {
+        "native": {
+          "precision": 0.7444913322846987,
+          "dice": 0.80441448349635,
+          "recall": 0.879656342046107
+        },
+        "one_pixel_wider": {
+          "precision": 0.881266756094741,
+          "dice": 0.844965706528147,
+          "recall": 0.8141066690512965
+        },
+        "two_pixels_wider": {
+          "precision": 0.9438394885631711,
+          "dice": 0.8187913328001326,
+          "recall": 0.7244760623110971
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -4013,
+        -2608,
+        -576
+      ],
+      "guard": -0.005298282596686521,
+      "gain": 0.005682323472293416,
+      "wide_quality_change": -0.009399309356123542,
+      "metrics": {
+        "native": {
+          "precision": 0.74703027896486,
+          "dice": 0.805308922859133,
+          "recall": 0.8782637386240534
+        },
+        "one_pixel_wider": {
+          "precision": 0.8828066639066371,
+          "dice": 0.8442385995113033,
+          "recall": 0.8114559523621233
+        },
+        "two_pixels_wider": {
+          "precision": 0.9442626357556992,
+          "dice": 0.816831196150727,
+          "recall": 0.7211688993329118
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1614,
+        -1060,
+        -153
+      ],
+      "guard": 0.00016334357461922355,
+      "gain": 0.001446997962915919,
+      "wide_quality_change": -0.002222473332021524,
+      "metrics": {
+        "native": {
+          "precision": 0.7414470569486122,
+          "dice": 0.8029580431987189,
+          "recall": 0.8804381184755486
+        },
+        "one_pixel_wider": {
+          "precision": 0.8799192349041298,
+          "dice": 0.8458571938134188,
+          "recall": 0.8169175785334291
+        },
+        "two_pixels_wider": {
+          "precision": 0.9444520949527877,
+          "dice": 0.821638130983818,
+          "recall": 0.7285762015129387
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2536,
+        -1700,
+        -395
+      ],
+      "guard": -0.0023578263523571508,
+      "gain": 0.003534479022493542,
+      "wide_quality_change": -0.005205543480133801,
+      "metrics": {
+        "native": {
+          "precision": 0.7439629717717456,
+          "dice": 0.8038516453824398,
+          "recall": 0.8790515169249564
+        },
+        "one_pixel_wider": {
+          "precision": 0.8815782822001517,
+          "dice": 0.845265357928386,
+          "recall": 0.8143964086064527
+        },
+        "two_pixels_wider": {
+          "precision": 0.9449995657377874,
+          "dice": 0.8197950021356842,
+          "recall": 0.7253626652089016
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3440,
+        -2303,
+        -621
+      ],
+      "guard": -0.004977729908927531,
+      "gain": 0.005550591035387853,
+      "wide_quality_change": -0.008428004438446157,
+      "metrics": {
+        "native": {
+          "precision": 0.7464271544769199,
+          "dice": 0.8046658218497823,
+          "recall": 0.8775712479487161
+        },
+        "one_pixel_wider": {
+          "precision": 0.883146323520766,
+          "dice": 0.8445676851646379,
+          "recall": 0.8117765050498823
+        },
+        "two_pixels_wider": {
+          "precision": 0.9455300899996051,
+          "dice": 0.8179292955989894,
+          "recall": 0.7221402042505892
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1871,
+        -1214,
+        -154
+      ],
+      "guard": 5.449787053912747e-05,
+      "gain": 0.0015385113918875426,
+      "wide_quality_change": -0.0026766831043872896,
+      "metrics": {
+        "native": {
+          "precision": 0.7417536891017319,
+          "dice": 0.8032870523774875,
+          "recall": 0.880795649886303
+        },
+        "one_pixel_wider": {
+          "precision": 0.8797956296089534,
+          "dice": 0.8457414455665552,
+          "recall": 0.816808732829349
+        },
+        "two_pixels_wider": {
+          "precision": 0.9439240635304221,
+          "dice": 0.8211839212114522,
+          "recall": 0.7281767729679685
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2805,
+        -1850,
+        -379
+      ],
+      "guard": -0.002501696053323066,
+      "gain": 0.003600282075854111,
+      "wide_quality_change": -0.005647948362317856,
+      "metrics": {
+        "native": {
+          "precision": 0.7442549301771031,
+          "dice": 0.8041604041619224,
+          "recall": 0.879380656441227
+        },
+        "one_pixel_wider": {
+          "precision": 0.8814179299015154,
+          "dice": 0.8451138639807272,
+          "recall": 0.8142525389054868
+        },
+        "two_pixels_wider": {
+          "precision": 0.944413180881938,
+          "dice": 0.8192913773173828,
+          "recall": 0.7249202603267175
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3745,
+        -2480,
+        -596
+      ],
+      "guard": -0.005066333264697853,
+      "gain": 0.005686579902133726,
+      "wide_quality_change": -0.008894448921150988,
+      "metrics": {
+        "native": {
+          "precision": 0.7468033771032534,
+          "dice": 0.8050661073443965,
+          "recall": 0.8780018825541995
+        },
+        "one_pixel_wider": {
+          "precision": 0.8830420786279243,
+          "dice": 0.8444717034171021,
+          "recall": 0.811687901694112
+        },
+        "two_pixels_wider": {
+          "precision": 0.9449061578181752,
+          "dice": 0.8173961356550766,
+          "recall": 0.7216737597678844
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1871,
+        -1214,
+        -154
+      ],
+      "guard": 5.449787053912747e-05,
+      "gain": 0.0015385113918875426,
+      "wide_quality_change": -0.0026766831043872896,
+      "metrics": {
+        "native": {
+          "precision": 0.7417536891017319,
+          "dice": 0.8032870523774875,
+          "recall": 0.880795649886303
+        },
+        "one_pixel_wider": {
+          "precision": 0.8797956296089534,
+          "dice": 0.8457414455665552,
+          "recall": 0.816808732829349
+        },
+        "two_pixels_wider": {
+          "precision": 0.9439240635304221,
+          "dice": 0.8211839212114522,
+          "recall": 0.7281767729679685
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2805,
+        -1850,
+        -379
+      ],
+      "guard": -0.002501696053323066,
+      "gain": 0.003600282075854111,
+      "wide_quality_change": -0.005647948362317856,
+      "metrics": {
+        "native": {
+          "precision": 0.7442549301771031,
+          "dice": 0.8041604041619224,
+          "recall": 0.879380656441227
+        },
+        "one_pixel_wider": {
+          "precision": 0.8814179299015154,
+          "dice": 0.8451138639807272,
+          "recall": 0.8142525389054868
+        },
+        "two_pixels_wider": {
+          "precision": 0.944413180881938,
+          "dice": 0.8192913773173828,
+          "recall": 0.7249202603267175
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3745,
+        -2480,
+        -596
+      ],
+      "guard": -0.005066333264697853,
+      "gain": 0.005686579902133726,
+      "wide_quality_change": -0.008894448921150988,
+      "metrics": {
+        "native": {
+          "precision": 0.7468033771032534,
+          "dice": 0.8050661073443965,
+          "recall": 0.8780018825541995
+        },
+        "one_pixel_wider": {
+          "precision": 0.8830420786279243,
+          "dice": 0.8444717034171021,
+          "recall": 0.811687901694112
+        },
+        "two_pixels_wider": {
+          "precision": 0.9449061578181752,
+          "dice": 0.8173961356550766,
+          "recall": 0.7216737597678844
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1440,
+        -924,
+        -121
+      ],
+      "guard": 0.0001196001211603015,
+      "gain": 0.0012806906985688982,
+      "wide_quality_change": -0.0019802170665358387,
+      "metrics": {
+        "native": {
+          "precision": 0.7411657744723966,
+          "dice": 0.8026535997490895,
+          "recall": 0.8801057056873226
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798679028516514,
+          "dice": 0.8458097529675921,
+          "recall": 0.8168738350799701
+        },
+        "two_pixels_wider": {
+          "precision": 0.9447260788906643,
+          "dice": 0.8218803872493037,
+          "recall": 0.7287937648644218
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2342,
+        -1561,
+        -376
+      ],
+      "guard": -0.0023821259134679806,
+      "gain": 0.0033703242705284686,
+      "wide_quality_change": -0.004946635496922647,
+      "metrics": {
+        "native": {
+          "precision": 0.7436673917603435,
+          "dice": 0.8035328155718358,
+          "recall": 0.8787049149262474
+        },
+        "one_pixel_wider": {
+          "precision": 0.8815455527076237,
+          "dice": 0.8452369320802919,
+          "recall": 0.8143721090453419
+        },
+        "two_pixels_wider": {
+          "precision": 0.9453257477210268,
+          "dice": 0.820083329990742,
+          "recall": 0.7256215731921127
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3248,
+        -2175,
+        -602
+      ],
+      "guard": -0.00498842223282292,
+      "gain": 0.005387374286688784,
+      "wide_quality_change": -0.008186658934325686,
+      "metrics": {
+        "native": {
+          "precision": 0.7461173541937931,
+          "dice": 0.8043317235594649,
+          "recall": 0.8772079724301453
+        },
+        "one_pixel_wider": {
+          "precision": 0.8831296903064947,
+          "dice": 0.8445540868807135,
+          "recall": 0.8117658127259869
+        },
+        "two_pixels_wider": {
+          "precision": 0.9458390532961655,
+          "dice": 0.8182000091215013,
+          "recall": 0.7223815497547097
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1548,
+        -974,
+        -105
+      ],
+      "guard": 9.110455072103285e-05,
+      "gain": 0.0013461171685134055,
+      "wide_quality_change": -0.002134479146539192,
+      "metrics": {
+        "native": {
+          "precision": 0.7413293672500132,
+          "dice": 0.8028240919659095,
+          "recall": 0.8802837027781099
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798351630139238,
+          "dice": 0.845779284496173,
+          "recall": 0.8168453395095309
+        },
+        "two_pixels_wider": {
+          "precision": 0.9445421785746237,
+          "dice": 0.8217261251693003,
+          "recall": 0.7286609079990168
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2444,
+        -1605,
+        -357
+      ],
+      "guard": -0.00241557509858481,
+      "gain": 0.0034201481303480774,
+      "wide_quality_change": -0.005084364858509938,
+      "metrics": {
+        "native": {
+          "precision": 0.7438059825665801,
+          "dice": 0.8036768961963985,
+          "recall": 0.8788549360763437
+        },
+        "one_pixel_wider": {
+          "precision": 0.8815066096210262,
+          "dice": 0.8452009453679953,
+          "recall": 0.814338659860225
+        },
+        "two_pixels_wider": {
+          "precision": 0.9451342601770001,
+          "dice": 0.8199231153837641,
+          "recall": 0.7254838438305254
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3378,
+        -2237,
+        -582
+      ],
+      "guard": -0.004971841005535715,
+      "gain": 0.005507724825978111,
+      "wide_quality_change": -0.00833132912534218,
+      "metrics": {
+        "native": {
+          "precision": 0.7463385899206977,
+          "dice": 0.8045614237343832,
+          "recall": 0.8774468165193723
+        },
+        "one_pixel_wider": {
+          "precision": 0.8831491556581688,
+          "dice": 0.8445719947892936,
+          "recall": 0.8117823939532741
+        },
+        "two_pixels_wider": {
+          "precision": 0.9456368639823133,
+          "dice": 0.818031353277806,
+          "recall": 0.7222368795636932
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1548,
+        -974,
+        -105
+      ],
+      "guard": 9.110455072103285e-05,
+      "gain": 0.0013461171685134055,
+      "wide_quality_change": -0.002134479146539192,
+      "metrics": {
+        "native": {
+          "precision": 0.7413293672500132,
+          "dice": 0.8028240919659095,
+          "recall": 0.8802837027781099
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798351630139238,
+          "dice": 0.845779284496173,
+          "recall": 0.8168453395095309
+        },
+        "two_pixels_wider": {
+          "precision": 0.9445421785746237,
+          "dice": 0.8217261251693003,
+          "recall": 0.7286609079990168
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2444,
+        -1605,
+        -357
+      ],
+      "guard": -0.00241557509858481,
+      "gain": 0.0034201481303480774,
+      "wide_quality_change": -0.005084364858509938,
+      "metrics": {
+        "native": {
+          "precision": 0.7438059825665801,
+          "dice": 0.8036768961963985,
+          "recall": 0.8788549360763437
+        },
+        "one_pixel_wider": {
+          "precision": 0.8815066096210262,
+          "dice": 0.8452009453679953,
+          "recall": 0.814338659860225
+        },
+        "two_pixels_wider": {
+          "precision": 0.9451342601770001,
+          "dice": 0.8199231153837641,
+          "recall": 0.7254838438305254
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3378,
+        -2237,
+        -582
+      ],
+      "guard": -0.004971841005535715,
+      "gain": 0.005507724825978111,
+      "wide_quality_change": -0.00833132912534218,
+      "metrics": {
+        "native": {
+          "precision": 0.7463385899206977,
+          "dice": 0.8045614237343832,
+          "recall": 0.8774468165193723
+        },
+        "one_pixel_wider": {
+          "precision": 0.8831491556581688,
+          "dice": 0.8445719947892936,
+          "recall": 0.8117823939532741
+        },
+        "two_pixels_wider": {
+          "precision": 0.9456368639823133,
+          "dice": 0.818031353277806,
+          "recall": 0.7222368795636932
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -1899,
+        -1155,
+        -104
+      ],
+      "guard": -0.0005841989401635939,
+      "gain": 0.0009673485637628487,
+      "wide_quality_change": -0.003183553131363648,
+      "metrics": {
+        "native": {
+          "precision": 0.7412616669296516,
+          "dice": 0.802758327962044,
+          "recall": 0.8802195323457696
+        },
+        "one_pixel_wider": {
+          "precision": 0.8791453261247844,
+          "dice": 0.8451078041922562,
+          "recall": 0.8161884105107358
+        },
+        "two_pixels_wider": {
+          "precision": 0.9433526900599484,
+          "dice": 0.8206770511844759,
+          "recall": 0.7277209335790368
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2849,
+        -1780,
+        -305
+      ],
+      "guard": -0.0031718349460506667,
+      "gain": 0.002981024414404898,
+      "wide_quality_change": -0.006172015078340087,
+      "metrics": {
+        "native": {
+          "precision": 0.7437248256713603,
+          "dice": 0.803595871710279,
+          "recall": 0.878772745882643
+        },
+        "one_pixel_wider": {
+          "precision": 0.8807095190843597,
+          "dice": 0.844426596496664,
+          "recall": 0.8135824000127592
+        },
+        "two_pixels_wider": {
+          "precision": 0.9437514615004268,
+          "dice": 0.8187068323717177,
+          "recall": 0.7243961936106953
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3784,
+        -2408,
+        -546
+      ],
+      "guard": -0.005725851217092348,
+      "gain": 0.005085270299383993,
+      "wide_quality_change": -0.00938365080435588,
+      "metrics": {
+        "native": {
+          "precision": 0.7463065322709319,
+          "dice": 0.804540216658521,
+          "recall": 0.8774398096110934
+        },
+        "one_pixel_wider": {
+          "precision": 0.8823363042547463,
+          "dice": 0.8437911882034212,
+          "recall": 0.8110283837417175
+        },
+        "two_pixels_wider": {
+          "precision": 0.9442913757163748,
+          "dice": 0.8168515968486568,
+          "recall": 0.7211845578846795
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -3875,
+        -2269,
+        -12
+      ],
+      "guard": -0.0026662367089185235,
+      "gain": 0.0005478770083878759,
+      "wide_quality_change": -0.007674887428592014,
+      "metrics": {
+        "native": {
+          "precision": 0.7425047615876565,
+          "dice": 0.8041074379511068,
+          "recall": 0.8817033237168589
+        },
+        "one_pixel_wider": {
+          "precision": 0.8770632883560294,
+          "dice": 0.8431146342579531,
+          "recall": 0.8142703880642497
+        },
+        "two_pixels_wider": {
+          "precision": 0.9381970418479744,
+          "dice": 0.8161857168872475,
+          "recall": 0.723732717024084
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -4803,
+        -2847,
+        -214
+      ],
+      "guard": -0.005222118901663464,
+      "gain": 0.002457108276083697,
+      "wide_quality_change": -0.01015373312461798,
+      "metrics": {
+        "native": {
+          "precision": 0.7449090719409834,
+          "dice": 0.8048755386756262,
+          "recall": 0.8801723466255812
+        },
+        "one_pixel_wider": {
+          "precision": 0.8784774405380942,
+          "dice": 0.8422931024112907,
+          "recall": 0.8115321160571464
+        },
+        "two_pixels_wider": {
+          "precision": 0.9385762060581021,
+          "dice": 0.8142121922991048,
+          "recall": 0.7204144755644174
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -5712,
+        -3393,
+        -398
+      ],
+      "guard": -0.008003614140110749,
+      "gain": 0.004317936236242215,
+      "wide_quality_change": -0.013480831270050841,
+      "metrics": {
+        "native": {
+          "precision": 0.7472564129330272,
+          "dice": 0.805565052770657,
+          "recall": 0.8785584452182056
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798517554663674,
+          "dice": 0.841419030424903,
+          "recall": 0.8087506208186991
+        },
+        "two_pixels_wider": {
+          "precision": 0.9389397867934621,
+          "dice": 0.812216729694725,
+          "recall": 0.7170873774189845
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -3875,
+        -2269,
+        -12
+      ],
+      "guard": -0.0026662367089185235,
+      "gain": 0.0005478770083878759,
+      "wide_quality_change": -0.007674887428592014,
+      "metrics": {
+        "native": {
+          "precision": 0.7425047615876565,
+          "dice": 0.8041074379511068,
+          "recall": 0.8817033237168589
+        },
+        "one_pixel_wider": {
+          "precision": 0.8770632883560294,
+          "dice": 0.8431146342579531,
+          "recall": 0.8142703880642497
+        },
+        "two_pixels_wider": {
+          "precision": 0.9381970418479744,
+          "dice": 0.8161857168872475,
+          "recall": 0.723732717024084
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -4803,
+        -2847,
+        -214
+      ],
+      "guard": -0.005222118901663464,
+      "gain": 0.002457108276083697,
+      "wide_quality_change": -0.01015373312461798,
+      "metrics": {
+        "native": {
+          "precision": 0.7449090719409834,
+          "dice": 0.8048755386756262,
+          "recall": 0.8801723466255812
+        },
+        "one_pixel_wider": {
+          "precision": 0.8784774405380942,
+          "dice": 0.8422931024112907,
+          "recall": 0.8115321160571464
+        },
+        "two_pixels_wider": {
+          "precision": 0.9385762060581021,
+          "dice": 0.8142121922991048,
+          "recall": 0.7204144755644174
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -5712,
+        -3393,
+        -398
+      ],
+      "guard": -0.008003614140110749,
+      "gain": 0.004317936236242215,
+      "wide_quality_change": -0.013480831270050841,
+      "metrics": {
+        "native": {
+          "precision": 0.7472564129330272,
+          "dice": 0.805565052770657,
+          "recall": 0.8785584452182056
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798517554663674,
+          "dice": 0.841419030424903,
+          "recall": 0.8087506208186991
+        },
+        "two_pixels_wider": {
+          "precision": 0.9389397867934621,
+          "dice": 0.812216729694725,
+          "recall": 0.7170873774189845
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -1899,
+        -1155,
+        -104
+      ],
+      "guard": -0.0005841989401635939,
+      "gain": 0.0009673485637628487,
+      "wide_quality_change": -0.003183553131363648,
+      "metrics": {
+        "native": {
+          "precision": 0.7412616669296516,
+          "dice": 0.802758327962044,
+          "recall": 0.8802195323457696
+        },
+        "one_pixel_wider": {
+          "precision": 0.8791453261247844,
+          "dice": 0.8451078041922562,
+          "recall": 0.8161884105107358
+        },
+        "two_pixels_wider": {
+          "precision": 0.9433526900599484,
+          "dice": 0.8206770511844759,
+          "recall": 0.7277209335790368
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2849,
+        -1780,
+        -305
+      ],
+      "guard": -0.0031718349460506667,
+      "gain": 0.002981024414404898,
+      "wide_quality_change": -0.006172015078340087,
+      "metrics": {
+        "native": {
+          "precision": 0.7437248256713603,
+          "dice": 0.803595871710279,
+          "recall": 0.878772745882643
+        },
+        "one_pixel_wider": {
+          "precision": 0.8807095190843597,
+          "dice": 0.844426596496664,
+          "recall": 0.8135824000127592
+        },
+        "two_pixels_wider": {
+          "precision": 0.9437514615004268,
+          "dice": 0.8187068323717177,
+          "recall": 0.7243961936106953
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3784,
+        -2408,
+        -546
+      ],
+      "guard": -0.005725851217092348,
+      "gain": 0.005085270299383993,
+      "wide_quality_change": -0.00938365080435588,
+      "metrics": {
+        "native": {
+          "precision": 0.7463065322709319,
+          "dice": 0.804540216658521,
+          "recall": 0.8774398096110934
+        },
+        "one_pixel_wider": {
+          "precision": 0.8823363042547463,
+          "dice": 0.8437911882034212,
+          "recall": 0.8110283837417175
+        },
+        "two_pixels_wider": {
+          "precision": 0.9442913757163748,
+          "dice": 0.8168515968486568,
+          "recall": 0.7211845578846795
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -3586,
+        -2155,
+        -61
+      ],
+      "guard": -0.0021619779033238418,
+      "gain": 0.0007832001011355838,
+      "wide_quality_change": -0.006887392858195618,
+      "metrics": {
+        "native": {
+          "precision": 0.7424711489675573,
+          "dice": 0.8040743849685601,
+          "recall": 0.8816720038089778
+        },
+        "one_pixel_wider": {
+          "precision": 0.8775675471616241,
+          "dice": 0.8436004193759556,
+          "recall": 0.8147405540939395
+        },
+        "two_pixels_wider": {
+          "precision": 0.9390986759137295,
+          "dice": 0.8169732114576439,
+          "recall": 0.7244332178232418
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -4527,
+        -2743,
+        -259
+      ],
+      "guard": -0.004736772965134528,
+      "gain": 0.0027171115123499345,
+      "wide_quality_change": -0.009469081244491195,
+      "metrics": {
+        "native": {
+          "precision": 0.7449027016476476,
+          "dice": 0.804867610311714,
+          "recall": 0.8801624356235518
+        },
+        "one_pixel_wider": {
+          "precision": 0.8790038173039625,
+          "dice": 0.8427972709992446,
+          "recall": 0.8120174619936753
+        },
+        "two_pixels_wider": {
+          "precision": 0.9394630923034473,
+          "dice": 0.8149839868978355,
+          "recall": 0.7210991274445442
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -5434,
+        -3298,
+        -449
+      ],
+      "guard": -0.007501258233824859,
+      "gain": 0.004588157403407511,
+      "wide_quality_change": -0.012795930954318857,
+      "metrics": {
+        "native": {
+          "precision": 0.7472459301581372,
+          "dice": 0.8055529990375258,
+          "recall": 0.8785444372038047
+        },
+        "one_pixel_wider": {
+          "precision": 0.880402680575588,
+          "dice": 0.8419437950815494,
+          "recall": 0.809252976724985
+        },
+        "two_pixels_wider": {
+          "precision": 0.9398344264809015,
+          "dice": 0.8129916992853987,
+          "recall": 0.7177722777347165
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -3586,
+        -2155,
+        -61
+      ],
+      "guard": -0.0021619779033238418,
+      "gain": 0.0007832001011355838,
+      "wide_quality_change": -0.006887392858195618,
+      "metrics": {
+        "native": {
+          "precision": 0.7424711489675573,
+          "dice": 0.8040743849685601,
+          "recall": 0.8816720038089778
+        },
+        "one_pixel_wider": {
+          "precision": 0.8775675471616241,
+          "dice": 0.8436004193759556,
+          "recall": 0.8147405540939395
+        },
+        "two_pixels_wider": {
+          "precision": 0.9390986759137295,
+          "dice": 0.8169732114576439,
+          "recall": 0.7244332178232418
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -4527,
+        -2743,
+        -259
+      ],
+      "guard": -0.004736772965134528,
+      "gain": 0.0027171115123499345,
+      "wide_quality_change": -0.009469081244491195,
+      "metrics": {
+        "native": {
+          "precision": 0.7449027016476476,
+          "dice": 0.804867610311714,
+          "recall": 0.8801624356235518
+        },
+        "one_pixel_wider": {
+          "precision": 0.8790038173039625,
+          "dice": 0.8427972709992446,
+          "recall": 0.8120174619936753
+        },
+        "two_pixels_wider": {
+          "precision": 0.9394630923034473,
+          "dice": 0.8149839868978355,
+          "recall": 0.7210991274445442
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -5434,
+        -3298,
+        -449
+      ],
+      "guard": -0.007501258233824859,
+      "gain": 0.004588157403407511,
+      "wide_quality_change": -0.012795930954318857,
+      "metrics": {
+        "native": {
+          "precision": 0.7472459301581372,
+          "dice": 0.8055529990375258,
+          "recall": 0.8785444372038047
+        },
+        "one_pixel_wider": {
+          "precision": 0.880402680575588,
+          "dice": 0.8419437950815494,
+          "recall": 0.809252976724985
+        },
+        "two_pixels_wider": {
+          "precision": 0.9398344264809015,
+          "dice": 0.8129916992853987,
+          "recall": 0.7177722777347165
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -1899,
+        -1155,
+        -104
+      ],
+      "guard": -0.0005841989401635939,
+      "gain": 0.0009673485637628487,
+      "wide_quality_change": -0.003183553131363648,
+      "metrics": {
+        "native": {
+          "precision": 0.7412616669296516,
+          "dice": 0.802758327962044,
+          "recall": 0.8802195323457696
+        },
+        "one_pixel_wider": {
+          "precision": 0.8791453261247844,
+          "dice": 0.8451078041922562,
+          "recall": 0.8161884105107358
+        },
+        "two_pixels_wider": {
+          "precision": 0.9433526900599484,
+          "dice": 0.8206770511844759,
+          "recall": 0.7277209335790368
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2849,
+        -1780,
+        -305
+      ],
+      "guard": -0.0031718349460506667,
+      "gain": 0.002981024414404898,
+      "wide_quality_change": -0.006172015078340087,
+      "metrics": {
+        "native": {
+          "precision": 0.7437248256713603,
+          "dice": 0.803595871710279,
+          "recall": 0.878772745882643
+        },
+        "one_pixel_wider": {
+          "precision": 0.8807095190843597,
+          "dice": 0.844426596496664,
+          "recall": 0.8135824000127592
+        },
+        "two_pixels_wider": {
+          "precision": 0.9437514615004268,
+          "dice": 0.8187068323717177,
+          "recall": 0.7243961936106953
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3784,
+        -2408,
+        -546
+      ],
+      "guard": -0.005725851217092348,
+      "gain": 0.005085270299383993,
+      "wide_quality_change": -0.00938365080435588,
+      "metrics": {
+        "native": {
+          "precision": 0.7463065322709319,
+          "dice": 0.804540216658521,
+          "recall": 0.8774398096110934
+        },
+        "one_pixel_wider": {
+          "precision": 0.8823363042547463,
+          "dice": 0.8437911882034212,
+          "recall": 0.8110283837417175
+        },
+        "two_pixels_wider": {
+          "precision": 0.9442913757163748,
+          "dice": 0.8168515968486568,
+          "recall": 0.7211845578846795
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -3188,
+        -1921,
+        -75
+      ],
+      "guard": -0.0016895417819315917,
+      "gain": 0.0009262538591550129,
+      "wide_quality_change": -0.00593000510388364,
+      "metrics": {
+        "native": {
+          "precision": 0.7422848203622039,
+          "dice": 0.8038698413662674,
+          "recall": 0.8814442900396162
+        },
+        "one_pixel_wider": {
+          "precision": 0.8780399832830164,
+          "dice": 0.8440497868076686,
+          "recall": 0.8151699951678438
+        },
+        "two_pixels_wider": {
+          "precision": 0.9401974225436973,
+          "dice": 0.8179305992119559,
+          "recall": 0.7252832756481935
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -4104,
+        -2534,
+        -303
+      ],
+      "guard": -0.004147513957290516,
+      "gain": 0.0029649597873260825,
+      "wide_quality_change": -0.008522470570756169,
+      "metrics": {
+        "native": {
+          "precision": 0.744752738339968,
+          "dice": 0.80470502803265,
+          "recall": 0.8799842743368955
+        },
+        "one_pixel_wider": {
+          "precision": 0.8796494771615944,
+          "dice": 0.8434125270892405,
+          "recall": 0.8126067210015193
+        },
+        "two_pixels_wider": {
+          "precision": 0.9406889461676787,
+          "dice": 0.8160509457330509,
+          "recall": 0.7220457381182792
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -5043,
+        -3112,
+        -495
+      ],
+      "guard": -0.006908182993742962,
+      "gain": 0.004882799566471363,
+      "wide_quality_change": -0.01187293207826634,
+      "metrics": {
+        "native": {
+          "precision": 0.7471794170661017,
+          "dice": 0.805472258522672,
+          "recall": 0.8784441082043472
+        },
+        "one_pixel_wider": {
+          "precision": 0.8810584779937513,
+          "dice": 0.8425657383678496,
+          "recall": 0.8098460519650669
+        },
+        "two_pixels_wider": {
+          "precision": 0.9410414402873724,
+          "dice": 0.8140365493511436,
+          "recall": 0.718695276610769
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -3188,
+        -1921,
+        -75
+      ],
+      "guard": -0.0016895417819315917,
+      "gain": 0.0009262538591550129,
+      "wide_quality_change": -0.00593000510388364,
+      "metrics": {
+        "native": {
+          "precision": 0.7422848203622039,
+          "dice": 0.8038698413662674,
+          "recall": 0.8814442900396162
+        },
+        "one_pixel_wider": {
+          "precision": 0.8780399832830164,
+          "dice": 0.8440497868076686,
+          "recall": 0.8151699951678438
+        },
+        "two_pixels_wider": {
+          "precision": 0.9401974225436973,
+          "dice": 0.8179305992119559,
+          "recall": 0.7252832756481935
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -4104,
+        -2534,
+        -303
+      ],
+      "guard": -0.004147513957290516,
+      "gain": 0.0029649597873260825,
+      "wide_quality_change": -0.008522470570756169,
+      "metrics": {
+        "native": {
+          "precision": 0.744752738339968,
+          "dice": 0.80470502803265,
+          "recall": 0.8799842743368955
+        },
+        "one_pixel_wider": {
+          "precision": 0.8796494771615944,
+          "dice": 0.8434125270892405,
+          "recall": 0.8126067210015193
+        },
+        "two_pixels_wider": {
+          "precision": 0.9406889461676787,
+          "dice": 0.8160509457330509,
+          "recall": 0.7220457381182792
+        }
+      }
+    },
+    {
+      "model": "native",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -5043,
+        -3112,
+        -495
+      ],
+      "guard": -0.006908182993742962,
+      "gain": 0.004882799566471363,
+      "wide_quality_change": -0.01187293207826634,
+      "metrics": {
+        "native": {
+          "precision": 0.7471794170661017,
+          "dice": 0.805472258522672,
+          "recall": 0.8784441082043472
+        },
+        "one_pixel_wider": {
+          "precision": 0.8810584779937513,
+          "dice": 0.8425657383678496,
+          "recall": 0.8098460519650669
+        },
+        "two_pixels_wider": {
+          "precision": 0.9410414402873724,
+          "dice": 0.8140365493511436,
+          "recall": 0.718695276610769
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -222,
+        -179,
+        -57
+      ],
+      "guard": 0.00021924882937562895,
+      "gain": 0.00039542022246535913,
+      "wide_quality_change": -0.00014635230877613203,
+      "metrics": {
+        "native": {
+          "precision": 0.7392982734275446,
+          "dice": 0.8006374829155571,
+          "recall": 0.8779047445811431
+        },
+        "one_pixel_wider": {
+          "precision": 0.8799648629442963,
+          "dice": 0.845908008790977,
+          "recall": 0.8169734837881855
+        },
+        "two_pixels_wider": {
+          "precision": 0.9468084229860869,
+          "dice": 0.8237142520070634,
+          "recall": 0.730436228255545
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1133,
+        -821,
+        -310
+      ],
+      "guard": -0.0021995251639291835,
+      "gain": 0.0025588006966387744,
+      "wide_quality_change": -0.00326832747444028,
+      "metrics": {
+        "native": {
+          "precision": 0.7418623037354328,
+          "dice": 0.8015868837012083,
+          "recall": 0.8765836685496786
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817275935847549,
+          "dice": 0.8454189243629813,
+          "recall": 0.8145547097948806
+        },
+        "two_pixels_wider": {
+          "precision": 0.9474597679810646,
+          "dice": 0.8219595751054436,
+          "recall": 0.7272998812145951
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2057,
+        -1452,
+        -562
+      ],
+      "guard": -0.004653998948295213,
+      "gain": 0.004744834305322021,
+      "wide_quality_change": -0.006406993178439957,
+      "metrics": {
+        "native": {
+          "precision": 0.7444916341416159,
+          "dice": 0.8025850071136766,
+          "recall": 0.8753119024344397
+        },
+        "one_pixel_wider": {
+          "precision": 0.8834703303959384,
+          "dice": 0.8448908402578974,
+          "recall": 0.8121002360105146
+        },
+        "two_pixels_wider": {
+          "precision": 0.9481109309427043,
+          "dice": 0.8201929967803974,
+          "recall": 0.7241612155105954
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -222,
+        -179,
+        -57
+      ],
+      "guard": 0.00021924882937562895,
+      "gain": 0.00039542022246535913,
+      "wide_quality_change": -0.00014635230877613203,
+      "metrics": {
+        "native": {
+          "precision": 0.7392982734275446,
+          "dice": 0.8006374829155571,
+          "recall": 0.8779047445811431
+        },
+        "one_pixel_wider": {
+          "precision": 0.8799648629442963,
+          "dice": 0.845908008790977,
+          "recall": 0.8169734837881855
+        },
+        "two_pixels_wider": {
+          "precision": 0.9468084229860869,
+          "dice": 0.8237142520070634,
+          "recall": 0.730436228255545
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1133,
+        -821,
+        -310
+      ],
+      "guard": -0.0021995251639291835,
+      "gain": 0.0025588006966387744,
+      "wide_quality_change": -0.00326832747444028,
+      "metrics": {
+        "native": {
+          "precision": 0.7418623037354328,
+          "dice": 0.8015868837012083,
+          "recall": 0.8765836685496786
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817275935847549,
+          "dice": 0.8454189243629813,
+          "recall": 0.8145547097948806
+        },
+        "two_pixels_wider": {
+          "precision": 0.9474597679810646,
+          "dice": 0.8219595751054436,
+          "recall": 0.7272998812145951
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2057,
+        -1452,
+        -562
+      ],
+      "guard": -0.004653998948295213,
+      "gain": 0.004744834305322021,
+      "wide_quality_change": -0.006406993178439957,
+      "metrics": {
+        "native": {
+          "precision": 0.7444916341416159,
+          "dice": 0.8025850071136766,
+          "recall": 0.8753119024344397
+        },
+        "one_pixel_wider": {
+          "precision": 0.8834703303959384,
+          "dice": 0.8448908402578974,
+          "recall": 0.8121002360105146
+        },
+        "two_pixels_wider": {
+          "precision": 0.9481109309427043,
+          "dice": 0.8201929967803974,
+          "recall": 0.7241612155105954
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -222,
+        -179,
+        -57
+      ],
+      "guard": 0.00021924882937562895,
+      "gain": 0.00039542022246535913,
+      "wide_quality_change": -0.00014635230877613203,
+      "metrics": {
+        "native": {
+          "precision": 0.7392982734275446,
+          "dice": 0.8006374829155571,
+          "recall": 0.8779047445811431
+        },
+        "one_pixel_wider": {
+          "precision": 0.8799648629442963,
+          "dice": 0.845908008790977,
+          "recall": 0.8169734837881855
+        },
+        "two_pixels_wider": {
+          "precision": 0.9468084229860869,
+          "dice": 0.8237142520070634,
+          "recall": 0.730436228255545
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1133,
+        -821,
+        -310
+      ],
+      "guard": -0.0021995251639291835,
+      "gain": 0.0025588006966387744,
+      "wide_quality_change": -0.00326832747444028,
+      "metrics": {
+        "native": {
+          "precision": 0.7418623037354328,
+          "dice": 0.8015868837012083,
+          "recall": 0.8765836685496786
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817275935847549,
+          "dice": 0.8454189243629813,
+          "recall": 0.8145547097948806
+        },
+        "two_pixels_wider": {
+          "precision": 0.9474597679810646,
+          "dice": 0.8219595751054436,
+          "recall": 0.7272998812145951
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2057,
+        -1452,
+        -562
+      ],
+      "guard": -0.004653998948295213,
+      "gain": 0.004744834305322021,
+      "wide_quality_change": -0.006406993178439957,
+      "metrics": {
+        "native": {
+          "precision": 0.7444916341416159,
+          "dice": 0.8025850071136766,
+          "recall": 0.8753119024344397
+        },
+        "one_pixel_wider": {
+          "precision": 0.8834703303959384,
+          "dice": 0.8448908402578974,
+          "recall": 0.8121002360105146
+        },
+        "two_pixels_wider": {
+          "precision": 0.9481109309427043,
+          "dice": 0.8201929967803974,
+          "recall": 0.7241612155105954
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -61,
+        -52,
+        -27
+      ],
+      "guard": 0.00013352660547527595,
+      "gain": 0.00018903093482403044,
+      "wide_quality_change": 2.7573109247169825e-05,
+      "metrics": {
+        "native": {
+          "precision": 0.7389818094046341,
+          "dice": 0.8002958444194711,
+          "recall": 0.877531918265808
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798685483919242,
+          "dice": 0.8458172503084398,
+          "recall": 0.8168877615642851
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470123299866942,
+          "dice": 0.8238930173895401,
+          "recall": 0.7305957817982826
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -992,
+        -711,
+        -281
+      ],
+      "guard": -0.002255695935646118,
+      "gain": 0.0023896299150231726,
+      "wide_quality_change": -0.0031339043702107716,
+      "metrics": {
+        "native": {
+          "precision": 0.7415804364950868,
+          "dice": 0.8012808763158376,
+          "recall": 0.8762468375076764
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816711192618698,
+          "dice": 0.8453627106951821,
+          "recall": 0.8144985390231637
+        },
+        "two_pixels_wider": {
+          "precision": 0.9476366008599978,
+          "dice": 0.8221121680107663,
+          "recall": 0.7274343043188246
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1874,
+        -1326,
+        -547
+      ],
+      "guard": -0.004720293415530152,
+      "gain": 0.004532992233249378,
+      "wide_quality_change": -0.006216696906266139,
+      "metrics": {
+        "native": {
+          "precision": 0.74414072600817,
+          "dice": 0.8022091818909715,
+          "recall": 0.8749060418947575
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833975543852389,
+          "dice": 0.8448214379339613,
+          "recall": 0.8120339415432797
+        },
+        "two_pixels_wider": {
+          "precision": 0.9483588255968491,
+          "dice": 0.8204079986609496,
+          "recall": 0.7243515117827692
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -61,
+        -52,
+        -27
+      ],
+      "guard": 0.00013352660547527595,
+      "gain": 0.00018903093482403044,
+      "wide_quality_change": 2.7573109247169825e-05,
+      "metrics": {
+        "native": {
+          "precision": 0.7389818094046341,
+          "dice": 0.8002958444194711,
+          "recall": 0.877531918265808
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798685483919242,
+          "dice": 0.8458172503084398,
+          "recall": 0.8168877615642851
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470123299866942,
+          "dice": 0.8238930173895401,
+          "recall": 0.7305957817982826
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -992,
+        -711,
+        -281
+      ],
+      "guard": -0.002255695935646118,
+      "gain": 0.0023896299150231726,
+      "wide_quality_change": -0.0031339043702107716,
+      "metrics": {
+        "native": {
+          "precision": 0.7415804364950868,
+          "dice": 0.8012808763158376,
+          "recall": 0.8762468375076764
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816711192618698,
+          "dice": 0.8453627106951821,
+          "recall": 0.8144985390231637
+        },
+        "two_pixels_wider": {
+          "precision": 0.9476366008599978,
+          "dice": 0.8221121680107663,
+          "recall": 0.7274343043188246
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1874,
+        -1326,
+        -547
+      ],
+      "guard": -0.004720293415530152,
+      "gain": 0.004532992233249378,
+      "wide_quality_change": -0.006216696906266139,
+      "metrics": {
+        "native": {
+          "precision": 0.74414072600817,
+          "dice": 0.8022091818909715,
+          "recall": 0.8749060418947575
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833975543852389,
+          "dice": 0.8448214379339613,
+          "recall": 0.8120339415432797
+        },
+        "two_pixels_wider": {
+          "precision": 0.9483588255968491,
+          "dice": 0.8204079986609496,
+          "recall": 0.7243515117827692
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -61,
+        -52,
+        -27
+      ],
+      "guard": 0.00013352660547527595,
+      "gain": 0.00018903093482403044,
+      "wide_quality_change": 2.7573109247169825e-05,
+      "metrics": {
+        "native": {
+          "precision": 0.7389818094046341,
+          "dice": 0.8002958444194711,
+          "recall": 0.877531918265808
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798685483919242,
+          "dice": 0.8458172503084398,
+          "recall": 0.8168877615642851
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470123299866942,
+          "dice": 0.8238930173895401,
+          "recall": 0.7305957817982826
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -992,
+        -711,
+        -281
+      ],
+      "guard": -0.002255695935646118,
+      "gain": 0.0023896299150231726,
+      "wide_quality_change": -0.0031339043702107716,
+      "metrics": {
+        "native": {
+          "precision": 0.7415804364950868,
+          "dice": 0.8012808763158376,
+          "recall": 0.8762468375076764
+        },
+        "one_pixel_wider": {
+          "precision": 0.8816711192618698,
+          "dice": 0.8453627106951821,
+          "recall": 0.8144985390231637
+        },
+        "two_pixels_wider": {
+          "precision": 0.9476366008599978,
+          "dice": 0.8221121680107663,
+          "recall": 0.7274343043188246
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1874,
+        -1326,
+        -547
+      ],
+      "guard": -0.004720293415530152,
+      "gain": 0.004532992233249378,
+      "wide_quality_change": -0.006216696906266139,
+      "metrics": {
+        "native": {
+          "precision": 0.74414072600817,
+          "dice": 0.8022091818909715,
+          "recall": 0.8749060418947575
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833975543852389,
+          "dice": 0.8448214379339613,
+          "recall": 0.8120339415432797
+        },
+        "two_pixels_wider": {
+          "precision": 0.9483588255968491,
+          "dice": 0.8204079986609496,
+          "recall": 0.7243515117827692
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        205,
+        154,
+        27
+      ],
+      "guard": -0.0004281478629430957,
+      "gain": -0.00023886959596841617,
+      "wide_quality_change": 0.00023472157029025276,
+      "metrics": {
+        "native": {
+          "precision": 0.7383838910462717,
+          "dice": 0.799648632074483,
+          "recall": 0.8768226606954046
+        },
+        "one_pixel_wider": {
+          "precision": 0.8796106656887017,
+          "dice": 0.8455664301194711,
+          "recall": 0.8166427683231209
+        },
+        "two_pixels_wider": {
+          "precision": 0.9472768141830151,
+          "dice": 0.8241249881981652,
+          "recall": 0.7308029302593256
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -737,
+        -519,
+        -229
+      ],
+      "guard": -0.0024309987199817584,
+      "gain": 0.0020249120493191497,
+      "wide_quality_change": -0.002910097067038264,
+      "metrics": {
+        "native": {
+          "precision": 0.7410374846857618,
+          "dice": 0.8006950767428245,
+          "recall": 0.8756074877502874
+        },
+        "one_pixel_wider": {
+          "precision": 0.8814846353397867,
+          "dice": 0.8451824147763224,
+          "recall": 0.8143232362388281
+        },
+        "two_pixels_wider": {
+          "precision": 0.9479193418582538,
+          "dice": 0.8223616186801108,
+          "recall": 0.7276581116219971
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1649,
+        -1154,
+        -473
+      ],
+      "guard": -0.004885617028800859,
+      "gain": 0.004173939391046322,
+      "wide_quality_change": -0.006069625653612909,
+      "metrics": {
+        "native": {
+          "precision": 0.7435947445456501,
+          "dice": 0.8016165672230354,
+          "recall": 0.8742535185201827
+        },
+        "one_pixel_wider": {
+          "precision": 0.8832254301633528,
+          "dice": 0.8446532170156346,
+          "recall": 0.811868617930009
+        },
+        "two_pixels_wider": {
+          "precision": 0.948547226001344,
+          "dice": 0.8205729813795033,
+          "recall": 0.7244985830354225
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        205,
+        154,
+        27
+      ],
+      "guard": -0.0004281478629430957,
+      "gain": -0.00023886959596841617,
+      "wide_quality_change": 0.00023472157029025276,
+      "metrics": {
+        "native": {
+          "precision": 0.7383838910462717,
+          "dice": 0.799648632074483,
+          "recall": 0.8768226606954046
+        },
+        "one_pixel_wider": {
+          "precision": 0.8796106656887017,
+          "dice": 0.8455664301194711,
+          "recall": 0.8166427683231209
+        },
+        "two_pixels_wider": {
+          "precision": 0.9472768141830151,
+          "dice": 0.8241249881981652,
+          "recall": 0.7308029302593256
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -737,
+        -519,
+        -229
+      ],
+      "guard": -0.0024309987199817584,
+      "gain": 0.0020249120493191497,
+      "wide_quality_change": -0.002910097067038264,
+      "metrics": {
+        "native": {
+          "precision": 0.7410374846857618,
+          "dice": 0.8006950767428245,
+          "recall": 0.8756074877502874
+        },
+        "one_pixel_wider": {
+          "precision": 0.8814846353397867,
+          "dice": 0.8451824147763224,
+          "recall": 0.8143232362388281
+        },
+        "two_pixels_wider": {
+          "precision": 0.9479193418582538,
+          "dice": 0.8223616186801108,
+          "recall": 0.7276581116219971
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1649,
+        -1154,
+        -473
+      ],
+      "guard": -0.004885617028800859,
+      "gain": 0.004173939391046322,
+      "wide_quality_change": -0.006069625653612909,
+      "metrics": {
+        "native": {
+          "precision": 0.7435947445456501,
+          "dice": 0.8016165672230354,
+          "recall": 0.8742535185201827
+        },
+        "one_pixel_wider": {
+          "precision": 0.8832254301633528,
+          "dice": 0.8446532170156346,
+          "recall": 0.811868617930009
+        },
+        "two_pixels_wider": {
+          "precision": 0.948547226001344,
+          "dice": 0.8205729813795033,
+          "recall": 0.7244985830354225
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        205,
+        154,
+        27
+      ],
+      "guard": -0.0004281478629430957,
+      "gain": -0.00023886959596841617,
+      "wide_quality_change": 0.00023472157029025276,
+      "metrics": {
+        "native": {
+          "precision": 0.7383838910462717,
+          "dice": 0.799648632074483,
+          "recall": 0.8768226606954046
+        },
+        "one_pixel_wider": {
+          "precision": 0.8796106656887017,
+          "dice": 0.8455664301194711,
+          "recall": 0.8166427683231209
+        },
+        "two_pixels_wider": {
+          "precision": 0.9472768141830151,
+          "dice": 0.8241249881981652,
+          "recall": 0.7308029302593256
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -737,
+        -519,
+        -229
+      ],
+      "guard": -0.0024309987199817584,
+      "gain": 0.0020249120493191497,
+      "wide_quality_change": -0.002910097067038264,
+      "metrics": {
+        "native": {
+          "precision": 0.7410374846857618,
+          "dice": 0.8006950767428245,
+          "recall": 0.8756074877502874
+        },
+        "one_pixel_wider": {
+          "precision": 0.8814846353397867,
+          "dice": 0.8451824147763224,
+          "recall": 0.8143232362388281
+        },
+        "two_pixels_wider": {
+          "precision": 0.9479193418582538,
+          "dice": 0.8223616186801108,
+          "recall": 0.7276581116219971
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.15,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1649,
+        -1154,
+        -473
+      ],
+      "guard": -0.004885617028800859,
+      "gain": 0.004173939391046322,
+      "wide_quality_change": -0.006069625653612909,
+      "metrics": {
+        "native": {
+          "precision": 0.7435947445456501,
+          "dice": 0.8016165672230354,
+          "recall": 0.8742535185201827
+        },
+        "one_pixel_wider": {
+          "precision": 0.8832254301633528,
+          "dice": 0.8446532170156346,
+          "recall": 0.811868617930009
+        },
+        "two_pixels_wider": {
+          "precision": 0.948547226001344,
+          "dice": 0.8205729813795033,
+          "recall": 0.7244985830354225
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -546,
+        -473,
+        -164
+      ],
+      "guard": 0.0005547681153957873,
+      "gain": 0.0009553807788919011,
+      "wide_quality_change": -0.0003954037073825578,
+      "metrics": {
+        "native": {
+          "precision": 0.7400662494722277,
+          "dice": 0.8014685724045897,
+          "recall": 0.8788158102547137
+        },
+        "one_pixel_wider": {
+          "precision": 0.8803168080124664,
+          "dice": 0.8462506243570603,
+          "recall": 0.8173090030742056
+        },
+        "two_pixels_wider": {
+          "precision": 0.9465232070491834,
+          "dice": 0.823465200608457,
+          "recall": 0.730214763085948
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1459,
+        -1114,
+        -424
+      ],
+      "guard": -0.0018978956413653325,
+      "gain": 0.003112160000215969,
+      "wide_quality_change": -0.0034893354496089435,
+      "metrics": {
+        "native": {
+          "precision": 0.7426427524123763,
+          "dice": 0.802428423789746,
+          "recall": 0.8775021693821069
+        },
+        "one_pixel_wider": {
+          "precision": 0.8820538635149658,
+          "dice": 0.8457317312734037,
+          "recall": 0.8148563393174445
+        },
+        "two_pixels_wider": {
+          "precision": 0.9471727717286458,
+          "dice": 0.8217101139698517,
+          "recall": 0.7270788732394264
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2371,
+        -1724,
+        -656
+      ],
+      "guard": -0.004402989414227121,
+      "gain": 0.005224495109032057,
+      "wide_quality_change": -0.006665593285860694,
+      "metrics": {
+        "native": {
+          "precision": 0.745184356740825,
+          "dice": 0.803331509912466,
+          "recall": 0.8761264035981776
+        },
+        "one_pixel_wider": {
+          "precision": 0.8837369294041494,
+          "dice": 0.8451487659212364,
+          "recall": 0.8123512455445827
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477730603918246,
+          "dice": 0.8199003587087541,
+          "recall": 0.7239026154031747
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -546,
+        -473,
+        -164
+      ],
+      "guard": 0.0005547681153957873,
+      "gain": 0.0009553807788919011,
+      "wide_quality_change": -0.0003954037073825578,
+      "metrics": {
+        "native": {
+          "precision": 0.7400662494722277,
+          "dice": 0.8014685724045897,
+          "recall": 0.8788158102547137
+        },
+        "one_pixel_wider": {
+          "precision": 0.8803168080124664,
+          "dice": 0.8462506243570603,
+          "recall": 0.8173090030742056
+        },
+        "two_pixels_wider": {
+          "precision": 0.9465232070491834,
+          "dice": 0.823465200608457,
+          "recall": 0.730214763085948
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1459,
+        -1114,
+        -424
+      ],
+      "guard": -0.0018978956413653325,
+      "gain": 0.003112160000215969,
+      "wide_quality_change": -0.0034893354496089435,
+      "metrics": {
+        "native": {
+          "precision": 0.7426427524123763,
+          "dice": 0.802428423789746,
+          "recall": 0.8775021693821069
+        },
+        "one_pixel_wider": {
+          "precision": 0.8820538635149658,
+          "dice": 0.8457317312734037,
+          "recall": 0.8148563393174445
+        },
+        "two_pixels_wider": {
+          "precision": 0.9471727717286458,
+          "dice": 0.8217101139698517,
+          "recall": 0.7270788732394264
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2371,
+        -1724,
+        -656
+      ],
+      "guard": -0.004402989414227121,
+      "gain": 0.005224495109032057,
+      "wide_quality_change": -0.006665593285860694,
+      "metrics": {
+        "native": {
+          "precision": 0.745184356740825,
+          "dice": 0.803331509912466,
+          "recall": 0.8761264035981776
+        },
+        "one_pixel_wider": {
+          "precision": 0.8837369294041494,
+          "dice": 0.8451487659212364,
+          "recall": 0.8123512455445827
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477730603918246,
+          "dice": 0.8199003587087541,
+          "recall": 0.7239026154031747
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -546,
+        -473,
+        -164
+      ],
+      "guard": 0.0005547681153957873,
+      "gain": 0.0009553807788919011,
+      "wide_quality_change": -0.0003954037073825578,
+      "metrics": {
+        "native": {
+          "precision": 0.7400662494722277,
+          "dice": 0.8014685724045897,
+          "recall": 0.8788158102547137
+        },
+        "one_pixel_wider": {
+          "precision": 0.8803168080124664,
+          "dice": 0.8462506243570603,
+          "recall": 0.8173090030742056
+        },
+        "two_pixels_wider": {
+          "precision": 0.9465232070491834,
+          "dice": 0.823465200608457,
+          "recall": 0.730214763085948
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1459,
+        -1114,
+        -424
+      ],
+      "guard": -0.0018978956413653325,
+      "gain": 0.003112160000215969,
+      "wide_quality_change": -0.0034893354496089435,
+      "metrics": {
+        "native": {
+          "precision": 0.7426427524123763,
+          "dice": 0.802428423789746,
+          "recall": 0.8775021693821069
+        },
+        "one_pixel_wider": {
+          "precision": 0.8820538635149658,
+          "dice": 0.8457317312734037,
+          "recall": 0.8148563393174445
+        },
+        "two_pixels_wider": {
+          "precision": 0.9471727717286458,
+          "dice": 0.8217101139698517,
+          "recall": 0.7270788732394264
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2371,
+        -1724,
+        -656
+      ],
+      "guard": -0.004402989414227121,
+      "gain": 0.005224495109032057,
+      "wide_quality_change": -0.006665593285860694,
+      "metrics": {
+        "native": {
+          "precision": 0.745184356740825,
+          "dice": 0.803331509912466,
+          "recall": 0.8761264035981776
+        },
+        "one_pixel_wider": {
+          "precision": 0.8837369294041494,
+          "dice": 0.8451487659212364,
+          "recall": 0.8123512455445827
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477730603918246,
+          "dice": 0.8199003587087541,
+          "recall": 0.7239026154031747
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -398,
+        -337,
+        -118
+      ],
+      "guard": 0.00048265859669138766,
+      "gain": 0.0007882417847033252,
+      "wide_quality_change": -0.00020539789120255225,
+      "metrics": {
+        "native": {
+          "precision": 0.7398049273206045,
+          "dice": 0.801185621803182,
+          "recall": 0.8785055997826351
+        },
+        "one_pixel_wider": {
+          "precision": 0.8802438521757123,
+          "dice": 0.8461782984241552,
+          "recall": 0.8172368935555012
+        },
+        "two_pixels_wider": {
+          "precision": 0.9467419875184866,
+          "dice": 0.823655206424637,
+          "recall": 0.7303829667639085
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1291,
+        -964,
+        -377
+      ],
+      "guard": -0.001989529586444272,
+      "gain": 0.0028926152838701924,
+      "wide_quality_change": -0.003330621435067793,
+      "metrics": {
+        "native": {
+          "precision": 0.7423042592729712,
+          "dice": 0.8020654939671005,
+          "recall": 0.8771093836941777
+        },
+        "one_pixel_wider": {
+          "precision": 0.8819532672216794,
+          "dice": 0.8456359509084894,
+          "recall": 0.8147647053723656
+        },
+        "two_pixels_wider": {
+          "precision": 0.9473828815450837,
+          "dice": 0.8218908293749243,
+          "recall": 0.7272375872539676
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2201,
+        -1599,
+        -635
+      ],
+      "guard": -0.0044219838470853645,
+      "gain": 0.005076909840350197,
+      "wide_quality_change": -0.006453073617324501,
+      "metrics": {
+        "native": {
+          "precision": 0.7449073926316326,
+          "dice": 0.8030332620697603,
+          "recall": 0.8758017459480774
+        },
+        "one_pixel_wider": {
+          "precision": 0.883718722975978,
+          "dice": 0.8451301085949675,
+          "recall": 0.8123322511117245
+        },
+        "two_pixels_wider": {
+          "precision": 0.9480529069953338,
+          "dice": 0.8201416961200481,
+          "recall": 0.7241151350717109
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -398,
+        -337,
+        -118
+      ],
+      "guard": 0.00048265859669138766,
+      "gain": 0.0007882417847033252,
+      "wide_quality_change": -0.00020539789120255225,
+      "metrics": {
+        "native": {
+          "precision": 0.7398049273206045,
+          "dice": 0.801185621803182,
+          "recall": 0.8785055997826351
+        },
+        "one_pixel_wider": {
+          "precision": 0.8802438521757123,
+          "dice": 0.8461782984241552,
+          "recall": 0.8172368935555012
+        },
+        "two_pixels_wider": {
+          "precision": 0.9467419875184866,
+          "dice": 0.823655206424637,
+          "recall": 0.7303829667639085
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1291,
+        -964,
+        -377
+      ],
+      "guard": -0.001989529586444272,
+      "gain": 0.0028926152838701924,
+      "wide_quality_change": -0.003330621435067793,
+      "metrics": {
+        "native": {
+          "precision": 0.7423042592729712,
+          "dice": 0.8020654939671005,
+          "recall": 0.8771093836941777
+        },
+        "one_pixel_wider": {
+          "precision": 0.8819532672216794,
+          "dice": 0.8456359509084894,
+          "recall": 0.8147647053723656
+        },
+        "two_pixels_wider": {
+          "precision": 0.9473828815450837,
+          "dice": 0.8218908293749243,
+          "recall": 0.7272375872539676
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2201,
+        -1599,
+        -635
+      ],
+      "guard": -0.0044219838470853645,
+      "gain": 0.005076909840350197,
+      "wide_quality_change": -0.006453073617324501,
+      "metrics": {
+        "native": {
+          "precision": 0.7449073926316326,
+          "dice": 0.8030332620697603,
+          "recall": 0.8758017459480774
+        },
+        "one_pixel_wider": {
+          "precision": 0.883718722975978,
+          "dice": 0.8451301085949675,
+          "recall": 0.8123322511117245
+        },
+        "two_pixels_wider": {
+          "precision": 0.9480529069953338,
+          "dice": 0.8201416961200481,
+          "recall": 0.7241151350717109
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -398,
+        -337,
+        -118
+      ],
+      "guard": 0.00048265859669138766,
+      "gain": 0.0007882417847033252,
+      "wide_quality_change": -0.00020539789120255225,
+      "metrics": {
+        "native": {
+          "precision": 0.7398049273206045,
+          "dice": 0.801185621803182,
+          "recall": 0.8785055997826351
+        },
+        "one_pixel_wider": {
+          "precision": 0.8802438521757123,
+          "dice": 0.8461782984241552,
+          "recall": 0.8172368935555012
+        },
+        "two_pixels_wider": {
+          "precision": 0.9467419875184866,
+          "dice": 0.823655206424637,
+          "recall": 0.7303829667639085
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1291,
+        -964,
+        -377
+      ],
+      "guard": -0.001989529586444272,
+      "gain": 0.0028926152838701924,
+      "wide_quality_change": -0.003330621435067793,
+      "metrics": {
+        "native": {
+          "precision": 0.7423042592729712,
+          "dice": 0.8020654939671005,
+          "recall": 0.8771093836941777
+        },
+        "one_pixel_wider": {
+          "precision": 0.8819532672216794,
+          "dice": 0.8456359509084894,
+          "recall": 0.8147647053723656
+        },
+        "two_pixels_wider": {
+          "precision": 0.9473828815450837,
+          "dice": 0.8218908293749243,
+          "recall": 0.7272375872539676
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2201,
+        -1599,
+        -635
+      ],
+      "guard": -0.0044219838470853645,
+      "gain": 0.005076909840350197,
+      "wide_quality_change": -0.006453073617324501,
+      "metrics": {
+        "native": {
+          "precision": 0.7449073926316326,
+          "dice": 0.8030332620697603,
+          "recall": 0.8758017459480774
+        },
+        "one_pixel_wider": {
+          "precision": 0.883718722975978,
+          "dice": 0.8451301085949675,
+          "recall": 0.8123322511117245
+        },
+        "two_pixels_wider": {
+          "precision": 0.9480529069953338,
+          "dice": 0.8201416961200481,
+          "recall": 0.7241151350717109
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -97,
+        -49,
+        -40
+      ],
+      "guard": 0.00011419975020687811,
+      "gain": 0.0002451893215935086,
+      "wide_quality_change": 3.458014195467651e-05,
+      "metrics": {
+        "native": {
+          "precision": 0.7391107202506325,
+          "dice": 0.8004348472236268,
+          "recall": 0.8776843095717475
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798519543194647,
+          "dice": 0.8457991940849412,
+          "recall": 0.8168684347090167
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470242935089812,
+          "dice": 0.8239020323574329,
+          "recall": 0.7306027888309901
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1032,
+        -744,
+        -314
+      ],
+      "guard": -0.0021377225478032003,
+      "gain": 0.0025620469319648786,
+      "wide_quality_change": -0.0030701736069416175,
+      "metrics": {
+        "native": {
+          "precision": 0.7417972034441487,
+          "dice": 0.801514219140152,
+          "recall": 0.8765015617251637
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817991863466913,
+          "dice": 0.8454852550086722,
+          "recall": 0.8146165124110066
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477187049525255,
+          "dice": 0.8221837984797473,
+          "recall": 0.7274980350820938
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1950,
+        -1398,
+        -572
+      ],
+      "guard": -0.004553049330795034,
+      "gain": 0.004758026469818988,
+      "wide_quality_change": -0.006213852451667279,
+      "metrics": {
+        "native": {
+          "precision": 0.7443990482013094,
+          "dice": 0.8024827406709936,
+          "recall": 0.8751978053467295
+        },
+        "one_pixel_wider": {
+          "precision": 0.8835893006652388,
+          "dice": 0.8450001052407524,
+          "recall": 0.8122011856280148
+        },
+        "two_pixels_wider": {
+          "precision": 0.9483648096583414,
+          "dice": 0.8204120940001183,
+          "recall": 0.7243543562373681
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -97,
+        -49,
+        -40
+      ],
+      "guard": 0.00011419975020687811,
+      "gain": 0.0002451893215935086,
+      "wide_quality_change": 3.458014195467651e-05,
+      "metrics": {
+        "native": {
+          "precision": 0.7391107202506325,
+          "dice": 0.8004348472236268,
+          "recall": 0.8776843095717475
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798519543194647,
+          "dice": 0.8457991940849412,
+          "recall": 0.8168684347090167
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470242935089812,
+          "dice": 0.8239020323574329,
+          "recall": 0.7306027888309901
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1032,
+        -744,
+        -314
+      ],
+      "guard": -0.0021377225478032003,
+      "gain": 0.0025620469319648786,
+      "wide_quality_change": -0.0030701736069416175,
+      "metrics": {
+        "native": {
+          "precision": 0.7417972034441487,
+          "dice": 0.801514219140152,
+          "recall": 0.8765015617251637
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817991863466913,
+          "dice": 0.8454852550086722,
+          "recall": 0.8146165124110066
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477187049525255,
+          "dice": 0.8221837984797473,
+          "recall": 0.7274980350820938
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1950,
+        -1398,
+        -572
+      ],
+      "guard": -0.004553049330795034,
+      "gain": 0.004758026469818988,
+      "wide_quality_change": -0.006213852451667279,
+      "metrics": {
+        "native": {
+          "precision": 0.7443990482013094,
+          "dice": 0.8024827406709936,
+          "recall": 0.8751978053467295
+        },
+        "one_pixel_wider": {
+          "precision": 0.8835893006652388,
+          "dice": 0.8450001052407524,
+          "recall": 0.8122011856280148
+        },
+        "two_pixels_wider": {
+          "precision": 0.9483648096583414,
+          "dice": 0.8204120940001183,
+          "recall": 0.7243543562373681
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -97,
+        -49,
+        -40
+      ],
+      "guard": 0.00011419975020687811,
+      "gain": 0.0002451893215935086,
+      "wide_quality_change": 3.458014195467651e-05,
+      "metrics": {
+        "native": {
+          "precision": 0.7391107202506325,
+          "dice": 0.8004348472236268,
+          "recall": 0.8776843095717475
+        },
+        "one_pixel_wider": {
+          "precision": 0.8798519543194647,
+          "dice": 0.8457991940849412,
+          "recall": 0.8168684347090167
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470242935089812,
+          "dice": 0.8239020323574329,
+          "recall": 0.7306027888309901
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1032,
+        -744,
+        -314
+      ],
+      "guard": -0.0021377225478032003,
+      "gain": 0.0025620469319648786,
+      "wide_quality_change": -0.0030701736069416175,
+      "metrics": {
+        "native": {
+          "precision": 0.7417972034441487,
+          "dice": 0.801514219140152,
+          "recall": 0.8765015617251637
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817991863466913,
+          "dice": 0.8454852550086722,
+          "recall": 0.8146165124110066
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477187049525255,
+          "dice": 0.8221837984797473,
+          "recall": 0.7274980350820938
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.35,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -1950,
+        -1398,
+        -572
+      ],
+      "guard": -0.004553049330795034,
+      "gain": 0.004758026469818988,
+      "wide_quality_change": -0.006213852451667279,
+      "metrics": {
+        "native": {
+          "precision": 0.7443990482013094,
+          "dice": 0.8024827406709936,
+          "recall": 0.8751978053467295
+        },
+        "one_pixel_wider": {
+          "precision": 0.8835893006652388,
+          "dice": 0.8450001052407524,
+          "recall": 0.8122011856280148
+        },
+        "two_pixels_wider": {
+          "precision": 0.9483648096583414,
+          "dice": 0.8204120940001183,
+          "recall": 0.7243543562373681
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1055,
+        -889,
+        -282
+      ],
+      "guard": 0.0007416750031437047,
+      "gain": 0.0015221382899959224,
+      "wide_quality_change": -0.0010518718728681486,
+      "metrics": {
+        "native": {
+          "precision": 0.7409797917702345,
+          "dice": 0.8024529992482403,
+          "recall": 0.8798874341211501
+        },
+        "one_pixel_wider": {
+          "precision": 0.8805367807366675,
+          "dice": 0.8464532600808818,
+          "recall": 0.8174959099619535
+        },
+        "two_pixels_wider": {
+          "precision": 0.9457862764329358,
+          "dice": 0.8228087324429714,
+          "recall": 0.7296214580231861
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1967,
+        -1515,
+        -537
+      ],
+      "guard": -0.0017406288405000803,
+      "gain": 0.0036643825099524907,
+      "wide_quality_change": -0.0040810388854755075,
+      "metrics": {
+        "native": {
+          "precision": 0.7435604559903843,
+          "dice": 0.8034147932513088,
+          "recall": 0.8785723273207576
+        },
+        "one_pixel_wider": {
+          "precision": 0.8822406049564309,
+          "dice": 0.8459030441289987,
+          "recall": 0.8150136061183098
+        },
+        "two_pixels_wider": {
+          "precision": 0.9464343325769864,
+          "dice": 0.8210540289494386,
+          "recall": 0.7264871698035599
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2865,
+        -2127,
+        -764
+      ],
+      "guard": -0.004277450673124017,
+      "gain": 0.005731889517808342,
+      "wide_quality_change": -0.007279207390654796,
+      "metrics": {
+        "native": {
+          "precision": 0.7460359241759277,
+          "dice": 0.804242451457798,
+          "recall": 0.877109140171771
+        },
+        "one_pixel_wider": {
+          "precision": 0.8839001507865992,
+          "dice": 0.8452923271516042,
+          "recall": 0.8124767842856858
+        },
+        "two_pixels_wider": {
+          "precision": 0.9470047121949714,
+          "dice": 0.8192189295822626,
+          "recall": 0.7232890012983806
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1202,
+        -964,
+        -283
+      ],
+      "guard": 0.0006960247443323908,
+      "gain": 0.0016080796845481804,
+      "wide_quality_change": -0.0012678409460259443,
+      "metrics": {
+        "native": {
+          "precision": 0.7412040997769396,
+          "dice": 0.8026875685117449,
+          "recall": 0.8801332705141418
+        },
+        "one_pixel_wider": {
+          "precision": 0.880484355519067,
+          "dice": 0.8464044598559791,
+          "recall": 0.8174502597031422
+        },
+        "two_pixels_wider": {
+          "precision": 0.9455303664945849,
+          "dice": 0.8225927633698136,
+          "recall": 0.7294346192673926
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2121,
+        -1587,
+        -529
+      ],
+      "guard": -0.0017906592529038923,
+      "gain": 0.0037496623468838974,
+      "wide_quality_change": -0.00428151402356447,
+      "metrics": {
+        "native": {
+          "precision": 0.7437893260846082,
+          "dice": 0.8036536064974943,
+          "recall": 0.8788220102374534
+        },
+        "one_pixel_wider": {
+          "precision": 0.8821822945360698,
+          "dice": 0.8458491911014063,
+          "recall": 0.8149635757059059
+        },
+        "two_pixels_wider": {
+          "precision": 0.9461579794275435,
+          "dice": 0.8208216699066655,
+          "recall": 0.7262866946654709
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3013,
+        -2201,
+        -740
+      ],
+      "guard": -0.004308423050901844,
+      "gain": 0.005795466114715042,
+      "wide_quality_change": -0.007512808895768441,
+      "metrics": {
+        "native": {
+          "precision": 0.7461991827864318,
+          "dice": 0.8044121133110925,
+          "recall": 0.8772857374566788
+        },
+        "one_pixel_wider": {
+          "precision": 0.8838640453699085,
+          "dice": 0.8452589863493365,
+          "recall": 0.812445811907908
+        },
+        "two_pixels_wider": {
+          "precision": 0.946680912976927,
+          "dice": 0.8189475474155292,
+          "recall": 0.7230553997932669
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1202,
+        -964,
+        -283
+      ],
+      "guard": 0.0006960247443323908,
+      "gain": 0.0016080796845481804,
+      "wide_quality_change": -0.0012678409460259443,
+      "metrics": {
+        "native": {
+          "precision": 0.7412040997769396,
+          "dice": 0.8026875685117449,
+          "recall": 0.8801332705141418
+        },
+        "one_pixel_wider": {
+          "precision": 0.880484355519067,
+          "dice": 0.8464044598559791,
+          "recall": 0.8174502597031422
+        },
+        "two_pixels_wider": {
+          "precision": 0.9455303664945849,
+          "dice": 0.8225927633698136,
+          "recall": 0.7294346192673926
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2121,
+        -1587,
+        -529
+      ],
+      "guard": -0.0017906592529038923,
+      "gain": 0.0037496623468838974,
+      "wide_quality_change": -0.00428151402356447,
+      "metrics": {
+        "native": {
+          "precision": 0.7437893260846082,
+          "dice": 0.8036536064974943,
+          "recall": 0.8788220102374534
+        },
+        "one_pixel_wider": {
+          "precision": 0.8821822945360698,
+          "dice": 0.8458491911014063,
+          "recall": 0.8149635757059059
+        },
+        "two_pixels_wider": {
+          "precision": 0.9461579794275435,
+          "dice": 0.8208216699066655,
+          "recall": 0.7262866946654709
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3013,
+        -2201,
+        -740
+      ],
+      "guard": -0.004308423050901844,
+      "gain": 0.005795466114715042,
+      "wide_quality_change": -0.007512808895768441,
+      "metrics": {
+        "native": {
+          "precision": 0.7461991827864318,
+          "dice": 0.8044121133110925,
+          "recall": 0.8772857374566788
+        },
+        "one_pixel_wider": {
+          "precision": 0.8838640453699085,
+          "dice": 0.8452589863493365,
+          "recall": 0.812445811907908
+        },
+        "two_pixels_wider": {
+          "precision": 0.946680912976927,
+          "dice": 0.8189475474155292,
+          "recall": 0.7230553997932669
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -906,
+        -748,
+        -249
+      ],
+      "guard": 0.000666118294829543,
+      "gain": 0.001353162225184168,
+      "wide_quality_change": -0.000849701117123125,
+      "metrics": {
+        "native": {
+          "precision": 0.7407272862782591,
+          "dice": 0.8021795614877053,
+          "recall": 0.8795882753676356
+        },
+        "one_pixel_wider": {
+          "precision": 0.8804513340990194,
+          "dice": 0.8463729711635987,
+          "recall": 0.8174203532536394
+        },
+        "two_pixels_wider": {
+          "precision": 0.946014633433536,
+          "dice": 0.8230109031987164,
+          "recall": 0.7298032472118062
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1817,
+        -1393,
+        -516
+      ],
+      "guard": -0.0017378550196053277,
+      "gain": 0.0035547070668414116,
+      "wide_quality_change": -0.0038672312377071583,
+      "metrics": {
+        "native": {
+          "precision": 0.7433451273182621,
+          "dice": 0.8031788475816775,
+          "recall": 0.8783100261082184
+        },
+        "one_pixel_wider": {
+          "precision": 0.882236582742331,
+          "dice": 0.8459024444114241,
+          "recall": 0.8150163799392045
+        },
+        "two_pixels_wider": {
+          "precision": 0.9467011432782924,
+          "dice": 0.8212910940229543,
+          "recall": 0.7267009774513282
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2714,
+        -2003,
+        -754
+      ],
+      "guard": -0.004283358711819063,
+      "gain": 0.005634809731643264,
+      "wide_quality_change": -0.0070356634234770565,
+      "metrics": {
+        "native": {
+          "precision": 0.7458548819455847,
+          "dice": 0.8040444750830448,
+          "recall": 0.876889544196439
+        },
+        "one_pixel_wider": {
+          "precision": 0.8838870334446121,
+          "dice": 0.8452828773813824,
+          "recall": 0.8124708762469908
+        },
+        "two_pixels_wider": {
+          "precision": 0.9473127167095189,
+          "dice": 0.8194905823969509,
+          "recall": 0.7235325452655583
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -955,
+        -786,
+        -256
+      ],
+      "guard": 0.0006799359842355468,
+      "gain": 0.001407762279784175,
+      "wide_quality_change": -0.0009034949254559388,
+      "metrics": {
+        "native": {
+          "precision": 0.7408204275478709,
+          "dice": 0.8022766626822175,
+          "recall": 0.8796896881526404
+        },
+        "one_pixel_wider": {
+          "precision": 0.8804673929386077,
+          "dice": 0.8463878253695671,
+          "recall": 0.8174341709430454
+        },
+        "two_pixels_wider": {
+          "precision": 0.945950398075183,
+          "dice": 0.8229571093903836,
+          "recall": 0.7297569750156121
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1877,
+        -1413,
+        -511
+      ],
+      "guard": -0.0017737810120609376,
+      "gain": 0.0035805301785263866,
+      "wide_quality_change": -0.003938953141808033,
+      "metrics": {
+        "native": {
+          "precision": 0.7434387360981201,
+          "dice": 0.8032762022211297,
+          "recall": 0.8784114388932235
+        },
+        "one_pixel_wider": {
+          "precision": 0.8821946201858429,
+          "dice": 0.8458637340616166,
+          "recall": 0.8149804539467489
+        },
+        "two_pixels_wider": {
+          "precision": 0.946601078720513,
+          "dice": 0.8212075388866718,
+          "recall": 0.7266292555472273
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2771,
+        -2032,
+        -746
+      ],
+      "guard": -0.004280595173937862,
+      "gain": 0.005680228885549421,
+      "wide_quality_change": -0.007105071717768197,
+      "metrics": {
+        "native": {
+          "precision": 0.7459424760281178,
+          "dice": 0.8041353535751348,
+          "recall": 0.8769839629962712
+        },
+        "one_pixel_wider": {
+          "precision": 0.8838902776698913,
+          "dice": 0.8452858620328124,
+          "recall": 0.812473639784872
+        },
+        "two_pixels_wider": {
+          "precision": 0.9472153899511486,
+          "dice": 0.8194095522334728,
+          "recall": 0.7234631369712672
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -955,
+        -786,
+        -256
+      ],
+      "guard": 0.0006799359842355468,
+      "gain": 0.001407762279784175,
+      "wide_quality_change": -0.0009034949254559388,
+      "metrics": {
+        "native": {
+          "precision": 0.7408204275478709,
+          "dice": 0.8022766626822175,
+          "recall": 0.8796896881526404
+        },
+        "one_pixel_wider": {
+          "precision": 0.8804673929386077,
+          "dice": 0.8463878253695671,
+          "recall": 0.8174341709430454
+        },
+        "two_pixels_wider": {
+          "precision": 0.945950398075183,
+          "dice": 0.8229571093903836,
+          "recall": 0.7297569750156121
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1877,
+        -1413,
+        -511
+      ],
+      "guard": -0.0017737810120609376,
+      "gain": 0.0035805301785263866,
+      "wide_quality_change": -0.003938953141808033,
+      "metrics": {
+        "native": {
+          "precision": 0.7434387360981201,
+          "dice": 0.8032762022211297,
+          "recall": 0.8784114388932235
+        },
+        "one_pixel_wider": {
+          "precision": 0.8821946201858429,
+          "dice": 0.8458637340616166,
+          "recall": 0.8149804539467489
+        },
+        "two_pixels_wider": {
+          "precision": 0.946601078720513,
+          "dice": 0.8212075388866718,
+          "recall": 0.7266292555472273
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2771,
+        -2032,
+        -746
+      ],
+      "guard": -0.004280595173937862,
+      "gain": 0.005680228885549421,
+      "wide_quality_change": -0.007105071717768197,
+      "metrics": {
+        "native": {
+          "precision": 0.7459424760281178,
+          "dice": 0.8041353535751348,
+          "recall": 0.8769839629962712
+        },
+        "one_pixel_wider": {
+          "precision": 0.8838902776698913,
+          "dice": 0.8452858620328124,
+          "recall": 0.812473639784872
+        },
+        "two_pixels_wider": {
+          "precision": 0.9472153899511486,
+          "dice": 0.8194095522334728,
+          "recall": 0.7234631369712672
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -649,
+        -523,
+        -180
+      ],
+      "guard": 0.0005892634358743987,
+      "gain": 0.0011129574776006512,
+      "wide_quality_change": -0.00047080927124676375,
+      "metrics": {
+        "native": {
+          "precision": 0.7403238743233318,
+          "dice": 0.8017366466040924,
+          "recall": 0.8790944299525145
+        },
+        "one_pixel_wider": {
+          "precision": 0.8803743365587797,
+          "dice": 0.8462961330025764,
+          "recall": 0.8173434983946842
+        },
+        "two_pixels_wider": {
+          "precision": 0.9464453995681306,
+          "dice": 0.8233897950445928,
+          "recall": 0.7301421773679858
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1539,
+        -1162,
+        -449
+      ],
+      "guard": -0.0018434534643454459,
+      "gain": 0.003254847774184888,
+      "wide_quality_change": -0.003543752096766606,
+      "metrics": {
+        "native": {
+          "precision": 0.7428512145646271,
+          "dice": 0.802643641949617,
+          "recall": 0.8777233543772736
+        },
+        "one_pixel_wider": {
+          "precision": 0.8821307769106529,
+          "dice": 0.8457969381484552,
+          "recall": 0.8149107814944644
+        },
+        "two_pixels_wider": {
+          "precision": 0.947118749425818,
+          "dice": 0.8216552700208497,
+          "recall": 0.7270244565922688
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2444,
+        -1785,
+        -709
+      ],
+      "guard": -0.004309560431551396,
+      "gain": 0.00542119150225967,
+      "wide_quality_change": -0.006654071200339784,
+      "metrics": {
+        "native": {
+          "precision": 0.7454565339774559,
+          "dice": 0.8036098694968029,
+          "recall": 0.8764085707657763
+        },
+        "one_pixel_wider": {
+          "precision": 0.8838581449539736,
+          "dice": 0.8452553740753037,
+          "recall": 0.8124446745272584
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477988784047214,
+          "dice": 0.819917591217644,
+          "recall": 0.7239141374886956
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -649,
+        -523,
+        -180
+      ],
+      "guard": 0.0005892634358743987,
+      "gain": 0.0011129574776006512,
+      "wide_quality_change": -0.00047080927124676375,
+      "metrics": {
+        "native": {
+          "precision": 0.7403238743233318,
+          "dice": 0.8017366466040924,
+          "recall": 0.8790944299525145
+        },
+        "one_pixel_wider": {
+          "precision": 0.8803743365587797,
+          "dice": 0.8462961330025764,
+          "recall": 0.8173434983946842
+        },
+        "two_pixels_wider": {
+          "precision": 0.9464453995681306,
+          "dice": 0.8233897950445928,
+          "recall": 0.7301421773679858
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1539,
+        -1162,
+        -449
+      ],
+      "guard": -0.0018434534643454459,
+      "gain": 0.003254847774184888,
+      "wide_quality_change": -0.003543752096766606,
+      "metrics": {
+        "native": {
+          "precision": 0.7428512145646271,
+          "dice": 0.802643641949617,
+          "recall": 0.8777233543772736
+        },
+        "one_pixel_wider": {
+          "precision": 0.8821307769106529,
+          "dice": 0.8457969381484552,
+          "recall": 0.8149107814944644
+        },
+        "two_pixels_wider": {
+          "precision": 0.947118749425818,
+          "dice": 0.8216552700208497,
+          "recall": 0.7270244565922688
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2444,
+        -1785,
+        -709
+      ],
+      "guard": -0.004309560431551396,
+      "gain": 0.00542119150225967,
+      "wide_quality_change": -0.006654071200339784,
+      "metrics": {
+        "native": {
+          "precision": 0.7454565339774559,
+          "dice": 0.8036098694968029,
+          "recall": 0.8764085707657763
+        },
+        "one_pixel_wider": {
+          "precision": 0.8838581449539736,
+          "dice": 0.8452553740753037,
+          "recall": 0.8124446745272584
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477988784047214,
+          "dice": 0.819917591217644,
+          "recall": 0.7239141374886956
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -649,
+        -523,
+        -180
+      ],
+      "guard": 0.0005892634358743987,
+      "gain": 0.0011129574776006512,
+      "wide_quality_change": -0.00047080927124676375,
+      "metrics": {
+        "native": {
+          "precision": 0.7403238743233318,
+          "dice": 0.8017366466040924,
+          "recall": 0.8790944299525145
+        },
+        "one_pixel_wider": {
+          "precision": 0.8803743365587797,
+          "dice": 0.8462961330025764,
+          "recall": 0.8173434983946842
+        },
+        "two_pixels_wider": {
+          "precision": 0.9464453995681306,
+          "dice": 0.8233897950445928,
+          "recall": 0.7301421773679858
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -1539,
+        -1162,
+        -449
+      ],
+      "guard": -0.0018434534643454459,
+      "gain": 0.003254847774184888,
+      "wide_quality_change": -0.003543752096766606,
+      "metrics": {
+        "native": {
+          "precision": 0.7428512145646271,
+          "dice": 0.802643641949617,
+          "recall": 0.8777233543772736
+        },
+        "one_pixel_wider": {
+          "precision": 0.8821307769106529,
+          "dice": 0.8457969381484552,
+          "recall": 0.8149107814944644
+        },
+        "two_pixels_wider": {
+          "precision": 0.947118749425818,
+          "dice": 0.8216552700208497,
+          "recall": 0.7270244565922688
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 0.65,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -2444,
+        -1785,
+        -709
+      ],
+      "guard": -0.004309560431551396,
+      "gain": 0.00542119150225967,
+      "wide_quality_change": -0.006654071200339784,
+      "metrics": {
+        "native": {
+          "precision": 0.7454565339774559,
+          "dice": 0.8036098694968029,
+          "recall": 0.8764085707657763
+        },
+        "one_pixel_wider": {
+          "precision": 0.8838581449539736,
+          "dice": 0.8452553740753037,
+          "recall": 0.8124446745272584
+        },
+        "two_pixels_wider": {
+          "precision": 0.9477988784047214,
+          "dice": 0.819917591217644,
+          "recall": 0.7239141374886956
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1406,
+        -1082,
+        -299
+      ],
+      "guard": 0.00028769774745640575,
+      "gain": 0.0013573686909644778,
+      "wide_quality_change": -0.0019241079789033,
+      "metrics": {
+        "native": {
+          "precision": 0.7411176905589467,
+          "dice": 0.8025992114400292,
+          "recall": 0.8800406507502618
+        },
+        "one_pixel_wider": {
+          "precision": 0.8800693427498925,
+          "dice": 0.8459939180630369,
+          "recall": 0.8170419327062662
+        },
+        "two_pixels_wider": {
+          "precision": 0.944793611526691,
+          "dice": 0.8219364963369362,
+          "recall": 0.7288419045295993
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2306,
+        -1729,
+        -544
+      ],
+      "guard": -0.0021856577860630555,
+      "gain": 0.0034542094350414887,
+      "wide_quality_change": -0.004903333492095707,
+      "metrics": {
+        "native": {
+          "precision": 0.7436017734465209,
+          "dice": 0.8034566869015277,
+          "recall": 0.8786116787494354
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817789413504723,
+          "dice": 0.8454511297312548,
+          "recall": 0.8145685771727468
+        },
+        "two_pixels_wider": {
+          "precision": 0.9453778324185869,
+          "dice": 0.8201303561645087,
+          "recall": 0.7256648751969397
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3249,
+        -2342,
+        -767
+      ],
+      "guard": -0.004697550762210234,
+      "gain": 0.005603461131831411,
+      "wide_quality_change": -0.008103232593260068,
+      "metrics": {
+        "native": {
+          "precision": 0.7462219394745591,
+          "dice": 0.804438000823404,
+          "recall": 0.8773125062751024
+        },
+        "one_pixel_wider": {
+          "precision": 0.883457278716014,
+          "dice": 0.8448622570955837,
+          "recall": 0.8120566841965996
+        },
+        "two_pixels_wider": {
+          "precision": 0.9459384377547153,
+          "dice": 0.8182904385978768,
+          "recall": 0.7224649760957753
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -2348,
+        -1667,
+        -327
+      ],
+      "guard": -0.0003953406248924374,
+      "gain": 0.001411832999781204,
+      "wide_quality_change": -0.0038440886283578335,
+      "metrics": {
+        "native": {
+          "precision": 0.7419617774864171,
+          "dice": 0.8035114215162571,
+          "recall": 0.8810400320691381
+        },
+        "one_pixel_wider": {
+          "precision": 0.8793341844400555,
+          "dice": 0.8453025988305173,
+          "recall": 0.8163889088748881
+        },
+        "two_pixels_wider": {
+          "precision": 0.9425760130852293,
+          "dice": 0.8200165156874817,
+          "recall": 0.7271454170493523
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -3276,
+        -2275,
+        -549
+      ],
+      "guard": -0.0029027893808816208,
+      "gain": 0.0035000718463643055,
+      "wide_quality_change": -0.006636427262515121,
+      "metrics": {
+        "native": {
+          "precision": 0.7445002759661453,
+          "dice": 0.8044303975472784,
+          "recall": 0.879682554956782
+        },
+        "one_pixel_wider": {
+          "precision": 0.8809721636534935,
+          "dice": 0.8446923903936924,
+          "recall": 0.8138514455779282
+        },
+        "two_pixels_wider": {
+          "precision": 0.9431128666062645,
+          "dice": 0.8181693329315815,
+          "recall": 0.7239317814265203
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -4158,
+        -2852,
+        -755
+      ],
+      "guard": -0.00555707723782406,
+      "gain": 0.00544418866793378,
+      "wide_quality_change": -0.00988764053140656,
+      "metrics": {
+        "native": {
+          "precision": 0.7468610957124241,
+          "dice": 0.8051297267189609,
+          "recall": 0.878072503582982
+        },
+        "one_pixel_wider": {
+          "precision": 0.8824995775503537,
+          "dice": 0.8439575062622723,
+          "recall": 0.8111971577209858
+        },
+        "two_pixels_wider": {
+          "precision": 0.9435977468960856,
+          "dice": 0.8162680903736501,
+          "recall": 0.7206805681576288
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -2348,
+        -1667,
+        -327
+      ],
+      "guard": -0.0003953406248924374,
+      "gain": 0.001411832999781204,
+      "wide_quality_change": -0.0038440886283578335,
+      "metrics": {
+        "native": {
+          "precision": 0.7419617774864171,
+          "dice": 0.8035114215162571,
+          "recall": 0.8810400320691381
+        },
+        "one_pixel_wider": {
+          "precision": 0.8793341844400555,
+          "dice": 0.8453025988305173,
+          "recall": 0.8163889088748881
+        },
+        "two_pixels_wider": {
+          "precision": 0.9425760130852293,
+          "dice": 0.8200165156874817,
+          "recall": 0.7271454170493523
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -3276,
+        -2275,
+        -549
+      ],
+      "guard": -0.0029027893808816208,
+      "gain": 0.0035000718463643055,
+      "wide_quality_change": -0.006636427262515121,
+      "metrics": {
+        "native": {
+          "precision": 0.7445002759661453,
+          "dice": 0.8044303975472784,
+          "recall": 0.879682554956782
+        },
+        "one_pixel_wider": {
+          "precision": 0.8809721636534935,
+          "dice": 0.8446923903936924,
+          "recall": 0.8138514455779282
+        },
+        "two_pixels_wider": {
+          "precision": 0.9431128666062645,
+          "dice": 0.8181693329315815,
+          "recall": 0.7239317814265203
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.0,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -4158,
+        -2852,
+        -755
+      ],
+      "guard": -0.00555707723782406,
+      "gain": 0.00544418866793378,
+      "wide_quality_change": -0.00988764053140656,
+      "metrics": {
+        "native": {
+          "precision": 0.7468610957124241,
+          "dice": 0.8051297267189609,
+          "recall": 0.878072503582982
+        },
+        "one_pixel_wider": {
+          "precision": 0.8824995775503537,
+          "dice": 0.8439575062622723,
+          "recall": 0.8111971577209858
+        },
+        "two_pixels_wider": {
+          "precision": 0.9435977468960856,
+          "dice": 0.8162680903736501,
+          "recall": 0.7206805681576288
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1406,
+        -1082,
+        -299
+      ],
+      "guard": 0.00028769774745640575,
+      "gain": 0.0013573686909644778,
+      "wide_quality_change": -0.0019241079789033,
+      "metrics": {
+        "native": {
+          "precision": 0.7411176905589467,
+          "dice": 0.8025992114400292,
+          "recall": 0.8800406507502618
+        },
+        "one_pixel_wider": {
+          "precision": 0.8800693427498925,
+          "dice": 0.8459939180630369,
+          "recall": 0.8170419327062662
+        },
+        "two_pixels_wider": {
+          "precision": 0.944793611526691,
+          "dice": 0.8219364963369362,
+          "recall": 0.7288419045295993
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2306,
+        -1729,
+        -544
+      ],
+      "guard": -0.0021856577860630555,
+      "gain": 0.0034542094350414887,
+      "wide_quality_change": -0.004903333492095707,
+      "metrics": {
+        "native": {
+          "precision": 0.7436017734465209,
+          "dice": 0.8034566869015277,
+          "recall": 0.8786116787494354
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817789413504723,
+          "dice": 0.8454511297312548,
+          "recall": 0.8145685771727468
+        },
+        "two_pixels_wider": {
+          "precision": 0.9453778324185869,
+          "dice": 0.8201303561645087,
+          "recall": 0.7256648751969397
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3249,
+        -2342,
+        -767
+      ],
+      "guard": -0.004697550762210234,
+      "gain": 0.005603461131831411,
+      "wide_quality_change": -0.008103232593260068,
+      "metrics": {
+        "native": {
+          "precision": 0.7462219394745591,
+          "dice": 0.804438000823404,
+          "recall": 0.8773125062751024
+        },
+        "one_pixel_wider": {
+          "precision": 0.883457278716014,
+          "dice": 0.8448622570955837,
+          "recall": 0.8120566841965996
+        },
+        "two_pixels_wider": {
+          "precision": 0.9459384377547153,
+          "dice": 0.8182904385978768,
+          "recall": 0.7224649760957753
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -2074,
+        -1490,
+        -324
+      ],
+      "guard": -0.0001773741244203153,
+      "gain": 0.0014185973607362956,
+      "wide_quality_change": -0.00324918330265056,
+      "metrics": {
+        "native": {
+          "precision": 0.7417573397078552,
+          "dice": 0.8032848533474738,
+          "recall": 0.8807842048988717
+        },
+        "one_pixel_wider": {
+          "precision": 0.8795521509405276,
+          "dice": 0.84550859318145,
+          "recall": 0.8165843871401703
+        },
+        "two_pixels_wider": {
+          "precision": 0.9432575730010351,
+          "dice": 0.820611421013189,
+          "recall": 0.7276743749717476
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2992,
+        -2121,
+        -557
+      ],
+      "guard": -0.0026695611589023782,
+      "gain": 0.0035193083104019807,
+      "wide_quality_change": -0.006091338943366331,
+      "metrics": {
+        "native": {
+          "precision": 0.7442811514587528,
+          "dice": 0.8041879629352124,
+          "recall": 0.8794093460441385
+        },
+        "one_pixel_wider": {
+          "precision": 0.8812297610889613,
+          "dice": 0.8449368742434095,
+          "recall": 0.8140846737999075
+        },
+        "two_pixels_wider": {
+          "precision": 0.9438145420067411,
+          "dice": 0.818782079373246,
+          "recall": 0.724476869745669
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3901,
+        -2724,
+        -771
+      ],
+      "guard": -0.005209824627031345,
+      "gain": 0.0055961733838951755,
+      "wide_quality_change": -0.009306282620522466,
+      "metrics": {
+        "native": {
+          "precision": 0.7467787742215248,
+          "dice": 0.8050360488613109,
+          "recall": 0.877963362766965
+        },
+        "one_pixel_wider": {
+          "precision": 0.8828858684731757,
+          "dice": 0.844322771166787,
+          "recall": 0.8115444103317785
+        },
+        "two_pixels_wider": {
+          "precision": 0.9443575173366465,
+          "dice": 0.8169260610036819,
+          "recall": 0.7212619260685129
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": false,
+      "near_delta": [
+        -2074,
+        -1490,
+        -324
+      ],
+      "guard": -0.0001773741244203153,
+      "gain": 0.0014185973607362956,
+      "wide_quality_change": -0.00324918330265056,
+      "metrics": {
+        "native": {
+          "precision": 0.7417573397078552,
+          "dice": 0.8032848533474738,
+          "recall": 0.8807842048988717
+        },
+        "one_pixel_wider": {
+          "precision": 0.8795521509405276,
+          "dice": 0.84550859318145,
+          "recall": 0.8165843871401703
+        },
+        "two_pixels_wider": {
+          "precision": 0.9432575730010351,
+          "dice": 0.820611421013189,
+          "recall": 0.7276743749717476
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2992,
+        -2121,
+        -557
+      ],
+      "guard": -0.0026695611589023782,
+      "gain": 0.0035193083104019807,
+      "wide_quality_change": -0.006091338943366331,
+      "metrics": {
+        "native": {
+          "precision": 0.7442811514587528,
+          "dice": 0.8041879629352124,
+          "recall": 0.8794093460441385
+        },
+        "one_pixel_wider": {
+          "precision": 0.8812297610889613,
+          "dice": 0.8449368742434095,
+          "recall": 0.8140846737999075
+        },
+        "two_pixels_wider": {
+          "precision": 0.9438145420067411,
+          "dice": 0.818782079373246,
+          "recall": 0.724476869745669
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.1,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3901,
+        -2724,
+        -771
+      ],
+      "guard": -0.005209824627031345,
+      "gain": 0.0055961733838951755,
+      "wide_quality_change": -0.009306282620522466,
+      "metrics": {
+        "native": {
+          "precision": 0.7467787742215248,
+          "dice": 0.8050360488613109,
+          "recall": 0.877963362766965
+        },
+        "one_pixel_wider": {
+          "precision": 0.8828858684731757,
+          "dice": 0.844322771166787,
+          "recall": 0.8115444103317785
+        },
+        "two_pixels_wider": {
+          "precision": 0.9443575173366465,
+          "dice": 0.8169260610036819,
+          "recall": 0.7212619260685129
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1329,
+        -1018,
+        -292
+      ],
+      "guard": 0.0002731131351454419,
+      "gain": 0.0012983860250454504,
+      "wide_quality_change": -0.0017994186515356558,
+      "metrics": {
+        "native": {
+          "precision": 0.7410155480303671,
+          "dice": 0.8024889675632279,
+          "recall": 0.8799209053469699
+        },
+        "one_pixel_wider": {
+          "precision": 0.880053519946634,
+          "dice": 0.8459787390176157,
+          "recall": 0.8170273480939553
+        },
+        "two_pixels_wider": {
+          "precision": 0.9449381622504506,
+          "dice": 0.8220611856643039,
+          "recall": 0.7289515310840708
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2220,
+        -1649,
+        -541
+      ],
+      "guard": -0.0022323069731271517,
+      "gain": 0.003365806578958297,
+      "wide_quality_change": -0.00478897744810447,
+      "metrics": {
+        "native": {
+          "precision": 0.7434764346071252,
+          "dice": 0.8033220531545691,
+          "recall": 0.8784662484866643
+        },
+        "one_pixel_wider": {
+          "precision": 0.8817274744777016,
+          "dice": 0.8454021902641129,
+          "recall": 0.8145219279856827
+        },
+        "two_pixels_wider": {
+          "precision": 0.9455293975516709,
+          "dice": 0.8202607134984561,
+          "recall": 0.7257792312409309
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.025,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3150,
+        -2263,
+        -760
+      ],
+      "guard": -0.0047558593773795454,
+      "gain": 0.00547721181193106,
+      "wide_quality_change": -0.00800337595720968,
+      "metrics": {
+        "native": {
+          "precision": 0.7460341761378384,
+          "dice": 0.8042374047127883,
+          "recall": 0.8770971716709038
+        },
+        "one_pixel_wider": {
+          "precision": 0.8833925434129339,
+          "dice": 0.8448009033513457,
+          "recall": 0.8119983755814303
+        },
+        "two_pixels_wider": {
+          "precision": 0.9460714392250228,
+          "dice": 0.8184045087400079,
+          "recall": 0.7225648327318257
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1710,
+        -1228,
+        -283
+      ],
+      "guard": 3.547761945288386e-05,
+      "gain": 0.0013584794662895305,
+      "wide_quality_change": -0.002529080071208334,
+      "metrics": {
+        "native": {
+          "precision": 0.7414059829500499,
+          "dice": 0.8029026011063352,
+          "recall": 0.8803626698291318
+        },
+        "one_pixel_wider": {
+          "precision": 0.8797832719094394,
+          "dice": 0.8457259396596429,
+          "recall": 0.8167897125782627
+        },
+        "two_pixels_wider": {
+          "precision": 0.944087048184295,
+          "dice": 0.8213315242446312,
+          "recall": 0.7283117792500432
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2595,
+        -1833,
+        -528
+      ],
+      "guard": -0.0025158420866594478,
+      "gain": 0.0033963429757992714,
+      "wide_quality_change": -0.00541727301490702,
+      "metrics": {
+        "native": {
+          "precision": 0.7438647231547801,
+          "dice": 0.8037336973230488,
+          "recall": 0.8789066369852465
+        },
+        "one_pixel_wider": {
+          "precision": 0.8814002587237286,
+          "dice": 0.8450982850965181,
+          "recall": 0.8142383928721504
+        },
+        "two_pixels_wider": {
+          "precision": 0.944689147952943,
+          "dice": 0.8195424832440974,
+          "recall": 0.7251509356741284
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.06,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3503,
+        -2457,
+        -767
+      ],
+      "guard": -0.005032260758054741,
+      "gain": 0.005502494911048095,
+      "wide_quality_change": -0.008595980609534815,
+      "metrics": {
+        "native": {
+          "precision": 0.7463997656604503,
+          "dice": 0.8046282398330007,
+          "recall": 0.8775201257476958
+        },
+        "one_pixel_wider": {
+          "precision": 0.8830775200885561,
+          "dice": 0.8445066942320494,
+          "recall": 0.8117219742007551
+        },
+        "two_pixels_wider": {
+          "precision": 0.9452760898752602,
+          "dice": 0.8177261235695278,
+          "recall": 0.7219722280795006
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.0,
+      "eligible": true,
+      "near_delta": [
+        -1710,
+        -1228,
+        -283
+      ],
+      "guard": 3.547761945288386e-05,
+      "gain": 0.0013584794662895305,
+      "wide_quality_change": -0.002529080071208334,
+      "metrics": {
+        "native": {
+          "precision": 0.7414059829500499,
+          "dice": 0.8029026011063352,
+          "recall": 0.8803626698291318
+        },
+        "one_pixel_wider": {
+          "precision": 0.8797832719094394,
+          "dice": 0.8457259396596429,
+          "recall": 0.8167897125782627
+        },
+        "two_pixels_wider": {
+          "precision": 0.944087048184295,
+          "dice": 0.8213315242446312,
+          "recall": 0.7283117792500432
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.005,
+      "eligible": false,
+      "near_delta": [
+        -2595,
+        -1833,
+        -528
+      ],
+      "guard": -0.0025158420866594478,
+      "gain": 0.0033963429757992714,
+      "wide_quality_change": -0.00541727301490702,
+      "metrics": {
+        "native": {
+          "precision": 0.7438647231547801,
+          "dice": 0.8037336973230488,
+          "recall": 0.8789066369852465
+        },
+        "one_pixel_wider": {
+          "precision": 0.8814002587237286,
+          "dice": 0.8450982850965181,
+          "recall": 0.8142383928721504
+        },
+        "two_pixels_wider": {
+          "precision": 0.944689147952943,
+          "dice": 0.8195424832440974,
+          "recall": 0.7251509356741284
+        }
+      }
+    },
+    {
+      "model": "mixed",
+      "blend": 1.0,
+      "margin": 0.25,
+      "cap": 0.12,
+      "trim": 0.01,
+      "eligible": false,
+      "near_delta": [
+        -3503,
+        -2457,
+        -767
+      ],
+      "guard": -0.005032260758054741,
+      "gain": 0.005502494911048095,
+      "wide_quality_change": -0.008595980609534815,
+      "metrics": {
+        "native": {
+          "precision": 0.7463997656604503,
+          "dice": 0.8046282398330007,
+          "recall": 0.8775201257476958
+        },
+        "one_pixel_wider": {
+          "precision": 0.8830775200885561,
+          "dice": 0.8445066942320494,
+          "recall": 0.8117219742007551
+        },
+        "two_pixels_wider": {
+          "precision": 0.9452760898752602,
+          "dice": 0.8177261235695278,
+          "recall": 0.7219722280795006
+        }
+      }
+    }
+  ],
+  "train_slices": "1-24",
+  "validation_slices": "26-30",
+  "seed": 20261206
+}

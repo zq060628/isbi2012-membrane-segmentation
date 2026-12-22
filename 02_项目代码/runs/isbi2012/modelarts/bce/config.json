@@ -1,0 +1,15 @@
+{
+  "loss": "bce",
+  "epochs": 30,
+  "batch_size": 4,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "device": "Ascend",
+  "mindspore": "2.7.1",
+  "omp_num_threads": null,
+  "training_slices": "1-24",
+  "validation_slices": "26-30",
+  "training_patches": 96,
+  "parameters": 1942049,
+  "threshold": 0.5
+}

@@ -1,0 +1,19 @@
+{
+  "test_slices": 30,
+  "selected_on_validation": {
+    "radius": 1,
+    "weak_probability": 0.3,
+    "validation_dice": 0.8069404989449362,
+    "thicker_validation_dice": 0.8377695757213885,
+    "mean_validation_dice": 0.8223550373331624
+  },
+  "boundary_recovery": {
+    "dice": 0.8334177693432174,
+    "precision": 0.8899001294447646,
+    "recall": 0.7845866165008272,
+    "interior_dice": 0.9359696072957007,
+    "predicted_membrane_fraction": 0.2583274841308594,
+    "false_negative": 16746.1,
+    "false_positive": 7436.1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "selection": "maximize precision on the two-pixel wider validation labels while retaining the first one-pass method's Dice and recall there",
+  "validation_slices": "26-30 of the train TIFF",
+  "reference": {
+    "dice": 0.813826109678993,
+    "precision": 0.9320730806346991,
+    "recall": 0.7235862161313341,
+    "interior_dice": 0.9302797251004067,
+    "predicted_membrane_fraction": 0.23761367797851562,
+    "false_negative": 22349.8,
+    "false_positive": 4234.2
+  },
+  "selected_profile": {
+    "step": 32,
+    "context": true,
+    "area_fraction": 0.92,
+    "retains_validation_quality": false,
+    "worst_quality_change": -0.02061108305743764,
+    "mean_precision": 0.8499255441000103,
+    "validation": {
+      "native": {
+        "dice": 0.7912379998956413,
+        "precision": 0.7306104345152361,
+        "recall": 0.8676119134647365,
+        "interior_dice": 0.9421941208082677,
+        "predicted_membrane_fraction": 0.2361602783203125,
+        "false_negative": 6990.8,
+        "false_positive": 16734.2
+      },
+      "one_pixel_wider": {
+        "dice": 0.8396087663467988,
+        "precision": 0.8734364793508366,
+        "recall": 0.8108671339263847,
+        "interior_dice": 0.9478617502852285,
+        "predicted_membrane_fraction": 0.2361602783203125,
+        "false_negative": 12749.6,
+        "false_positive": 7871.2
+      },
+      "two_pixels_wider": {
+        "dice": 0.8227656040944767,
+        "precision": 0.9457297184339583,
+        "recall": 0.7295871311354242,
+        "interior_dice": 0.933829300253602,
+        "predicted_membrane_fraction": 0.2361602783203125,
+        "false_negative": 21873.4,
+        "false_positive": 3376.8
+      }
+    },
+    "checkpoint": "distant_negatives_step_032.ckpt",
+    "sha256": "d2fdbd273ad0b087ed940b78d97d4e8ced93e84cf20b48e49e92418037be829c"
+  }
+}

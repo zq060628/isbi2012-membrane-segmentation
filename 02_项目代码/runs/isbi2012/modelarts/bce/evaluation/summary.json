@@ -1,0 +1,9 @@
+{
+  "slices": 30,
+  "device": "Ascend",
+  "threshold": 0.5,
+  "mean_dice": 0.7800305031857773,
+  "mean_precision": 0.9207077834052428,
+  "mean_recall": 0.6776723857171768,
+  "median_inference_ms": 6.077500000174041
+}

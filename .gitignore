@@ -1,0 +1,20 @@
+# 本地环境、编辑器和部署凭据
+.cache/
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.tar.gz
+~$*
+
+# 课程提交目录只保留图证，代码和报告以各自的正式目录为准
+/01_提交材料/**/code/
+/01_提交材料/**/paper.docx
+/01_提交材料/**/*.zip

@@ -1,0 +1,375 @@
+{
+  "datasets": [
+    {
+      "id": "isbi2012",
+      "name": "ISBI 2012",
+      "volumes": [
+        {
+          "name": "官方测试卷",
+          "annotation": "二值膜标注",
+          "slices": [
+            {
+              "name": "切片 01",
+              "image": "/api/dataset-images/isbi2012/test/001.png",
+              "mask": "/api/dataset-images/isbi2012/test/001-mask.png"
+            },
+            {
+              "name": "切片 02",
+              "image": "/api/dataset-images/isbi2012/test/002.png",
+              "mask": "/api/dataset-images/isbi2012/test/002-mask.png"
+            },
+            {
+              "name": "切片 03",
+              "image": "/api/dataset-images/isbi2012/test/003.png",
+              "mask": "/api/dataset-images/isbi2012/test/003-mask.png"
+            },
+            {
+              "name": "切片 04",
+              "image": "/api/dataset-images/isbi2012/test/004.png",
+              "mask": "/api/dataset-images/isbi2012/test/004-mask.png"
+            },
+            {
+              "name": "切片 05",
+              "image": "/api/dataset-images/isbi2012/test/005.png",
+              "mask": "/api/dataset-images/isbi2012/test/005-mask.png"
+            },
+            {
+              "name": "切片 06",
+              "image": "/api/dataset-images/isbi2012/test/006.png",
+              "mask": "/api/dataset-images/isbi2012/test/006-mask.png"
+            },
+            {
+              "name": "切片 07",
+              "image": "/api/dataset-images/isbi2012/test/007.png",
+              "mask": "/api/dataset-images/isbi2012/test/007-mask.png"
+            },
+            {
+              "name": "切片 08",
+              "image": "/api/dataset-images/isbi2012/test/008.png",
+              "mask": "/api/dataset-images/isbi2012/test/008-mask.png"
+            },
+            {
+              "name": "切片 09",
+              "image": "/api/dataset-images/isbi2012/test/009.png",
+              "mask": "/api/dataset-images/isbi2012/test/009-mask.png"
+            },
+            {
+              "name": "切片 10",
+              "image": "/api/dataset-images/isbi2012/test/010.png",
+              "mask": "/api/dataset-images/isbi2012/test/010-mask.png"
+            },
+            {
+              "name": "切片 11",
+              "image": "/api/dataset-images/isbi2012/test/011.png",
+              "mask": "/api/dataset-images/isbi2012/test/011-mask.png"
+            },
+            {
+              "name": "切片 12",
+              "image": "/api/dataset-images/isbi2012/test/012.png",
+              "mask": "/api/dataset-images/isbi2012/test/012-mask.png"
+            },
+            {
+              "name": "切片 13",
+              "image": "/api/dataset-images/isbi2012/test/013.png",
+              "mask": "/api/dataset-images/isbi2012/test/013-mask.png"
+            },
+            {
+              "name": "切片 14",
+              "image": "/api/dataset-images/isbi2012/test/014.png",
+              "mask": "/api/dataset-images/isbi2012/test/014-mask.png"
+            },
+            {
+              "name": "切片 15",
+              "image": "/api/dataset-images/isbi2012/test/015.png",
+              "mask": "/api/dataset-images/isbi2012/test/015-mask.png"
+            },
+            {
+              "name": "切片 16",
+              "image": "/api/dataset-images/isbi2012/test/016.png",
+              "mask": "/api/dataset-images/isbi2012/test/016-mask.png"
+            },
+            {
+              "name": "切片 17",
+              "image": "/api/dataset-images/isbi2012/test/017.png",
+              "mask": "/api/dataset-images/isbi2012/test/017-mask.png"
+            },
+            {
+              "name": "切片 18",
+              "image": "/api/dataset-images/isbi2012/test/018.png",
+              "mask": "/api/dataset-images/isbi2012/test/018-mask.png"
+            },
+            {
+              "name": "切片 19",
+              "image": "/api/dataset-images/isbi2012/test/019.png",
+              "mask": "/api/dataset-images/isbi2012/test/019-mask.png"
+            },
+            {
+              "name": "切片 20",
+              "image": "/api/dataset-images/isbi2012/test/020.png",
+              "mask": "/api/dataset-images/isbi2012/test/020-mask.png"
+            },
+            {
+              "name": "切片 21",
+              "image": "/api/dataset-images/isbi2012/test/021.png",
+              "mask": "/api/dataset-images/isbi2012/test/021-mask.png"
+            },
+            {
+              "name": "切片 22",
+              "image": "/api/dataset-images/isbi2012/test/022.png",
+              "mask": "/api/dataset-images/isbi2012/test/022-mask.png"
+            },
+            {
+              "name": "切片 23",
+              "image": "/api/dataset-images/isbi2012/test/023.png",
+              "mask": "/api/dataset-images/isbi2012/test/023-mask.png"
+            },
+            {
+              "name": "切片 24",
+              "image": "/api/dataset-images/isbi2012/test/024.png",
+              "mask": "/api/dataset-images/isbi2012/test/024-mask.png"
+            },
+            {
+              "name": "切片 25",
+              "image": "/api/dataset-images/isbi2012/test/025.png",
+              "mask": "/api/dataset-images/isbi2012/test/025-mask.png"
+            },
+            {
+              "name": "切片 26",
+              "image": "/api/dataset-images/isbi2012/test/026.png",
+              "mask": "/api/dataset-images/isbi2012/test/026-mask.png"
+            },
+            {
+              "name": "切片 27",
+              "image": "/api/dataset-images/isbi2012/test/027.png",
+              "mask": "/api/dataset-images/isbi2012/test/027-mask.png"
+            },
+            {
+              "name": "切片 28",
+              "image": "/api/dataset-images/isbi2012/test/028.png",
+              "mask": "/api/dataset-images/isbi2012/test/028-mask.png"
+            },
+            {
+              "name": "切片 29",
+              "image": "/api/dataset-images/isbi2012/test/029.png",
+              "mask": "/api/dataset-images/isbi2012/test/029-mask.png"
+            },
+            {
+              "name": "切片 30",
+              "image": "/api/dataset-images/isbi2012/test/030.png",
+              "mask": "/api/dataset-images/isbi2012/test/030-mask.png"
+            }
+          ]
+        },
+        {
+          "name": "训练卷留出的第 25 张",
+          "annotation": "二值膜标注",
+          "slices": [
+            {
+              "name": "切片 25",
+              "image": "/api/dataset-images/isbi2012/held-out/001.png",
+              "mask": "/api/dataset-images/isbi2012/held-out/001-mask.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerhard",
+      "name": "Gerhard",
+      "volumes": [
+        {
+          "name": "Stack 1",
+          "annotation": "二值膜标注",
+          "slices": [
+            {
+              "name": "切片 00",
+              "image": "/api/dataset-images/gerhard/stack1/001.png",
+              "mask": "/api/dataset-images/gerhard/stack1/001-mask.png"
+            },
+            {
+              "name": "切片 01",
+              "image": "/api/dataset-images/gerhard/stack1/002.png",
+              "mask": "/api/dataset-images/gerhard/stack1/002-mask.png"
+            },
+            {
+              "name": "切片 02",
+              "image": "/api/dataset-images/gerhard/stack1/003.png",
+              "mask": "/api/dataset-images/gerhard/stack1/003-mask.png"
+            },
+            {
+              "name": "切片 03",
+              "image": "/api/dataset-images/gerhard/stack1/004.png",
+              "mask": "/api/dataset-images/gerhard/stack1/004-mask.png"
+            },
+            {
+              "name": "切片 04",
+              "image": "/api/dataset-images/gerhard/stack1/005.png",
+              "mask": "/api/dataset-images/gerhard/stack1/005-mask.png"
+            },
+            {
+              "name": "切片 05",
+              "image": "/api/dataset-images/gerhard/stack1/006.png",
+              "mask": "/api/dataset-images/gerhard/stack1/006-mask.png"
+            },
+            {
+              "name": "切片 06",
+              "image": "/api/dataset-images/gerhard/stack1/007.png",
+              "mask": "/api/dataset-images/gerhard/stack1/007-mask.png"
+            },
+            {
+              "name": "切片 07",
+              "image": "/api/dataset-images/gerhard/stack1/008.png",
+              "mask": "/api/dataset-images/gerhard/stack1/008-mask.png"
+            },
+            {
+              "name": "切片 08",
+              "image": "/api/dataset-images/gerhard/stack1/009.png",
+              "mask": "/api/dataset-images/gerhard/stack1/009-mask.png"
+            },
+            {
+              "name": "切片 09",
+              "image": "/api/dataset-images/gerhard/stack1/010.png",
+              "mask": "/api/dataset-images/gerhard/stack1/010-mask.png"
+            },
+            {
+              "name": "切片 10",
+              "image": "/api/dataset-images/gerhard/stack1/011.png",
+              "mask": "/api/dataset-images/gerhard/stack1/011-mask.png"
+            },
+            {
+              "name": "切片 11",
+              "image": "/api/dataset-images/gerhard/stack1/012.png",
+              "mask": "/api/dataset-images/gerhard/stack1/012-mask.png"
+            },
+            {
+              "name": "切片 12",
+              "image": "/api/dataset-images/gerhard/stack1/013.png",
+              "mask": "/api/dataset-images/gerhard/stack1/013-mask.png"
+            },
+            {
+              "name": "切片 13",
+              "image": "/api/dataset-images/gerhard/stack1/014.png",
+              "mask": "/api/dataset-images/gerhard/stack1/014-mask.png"
+            },
+            {
+              "name": "切片 14",
+              "image": "/api/dataset-images/gerhard/stack1/015.png",
+              "mask": "/api/dataset-images/gerhard/stack1/015-mask.png"
+            },
+            {
+              "name": "切片 15",
+              "image": "/api/dataset-images/gerhard/stack1/016.png",
+              "mask": "/api/dataset-images/gerhard/stack1/016-mask.png"
+            },
+            {
+              "name": "切片 16",
+              "image": "/api/dataset-images/gerhard/stack1/017.png",
+              "mask": "/api/dataset-images/gerhard/stack1/017-mask.png"
+            },
+            {
+              "name": "切片 17",
+              "image": "/api/dataset-images/gerhard/stack1/018.png",
+              "mask": "/api/dataset-images/gerhard/stack1/018-mask.png"
+            },
+            {
+              "name": "切片 18",
+              "image": "/api/dataset-images/gerhard/stack1/019.png",
+              "mask": "/api/dataset-images/gerhard/stack1/019-mask.png"
+            },
+            {
+              "name": "切片 19",
+              "image": "/api/dataset-images/gerhard/stack1/020.png",
+              "mask": "/api/dataset-images/gerhard/stack1/020-mask.png"
+            }
+          ]
+        },
+        {
+          "name": "Stack 2",
+          "annotation": "原图",
+          "slices": [
+            {
+              "name": "切片 00",
+              "image": "/api/dataset-images/gerhard/stack2/001.png"
+            },
+            {
+              "name": "切片 01",
+              "image": "/api/dataset-images/gerhard/stack2/002.png"
+            },
+            {
+              "name": "切片 02",
+              "image": "/api/dataset-images/gerhard/stack2/003.png"
+            },
+            {
+              "name": "切片 03",
+              "image": "/api/dataset-images/gerhard/stack2/004.png"
+            },
+            {
+              "name": "切片 04",
+              "image": "/api/dataset-images/gerhard/stack2/005.png"
+            },
+            {
+              "name": "切片 05",
+              "image": "/api/dataset-images/gerhard/stack2/006.png"
+            },
+            {
+              "name": "切片 06",
+              "image": "/api/dataset-images/gerhard/stack2/007.png"
+            },
+            {
+              "name": "切片 07",
+              "image": "/api/dataset-images/gerhard/stack2/008.png"
+            },
+            {
+              "name": "切片 08",
+              "image": "/api/dataset-images/gerhard/stack2/009.png"
+            },
+            {
+              "name": "切片 09",
+              "image": "/api/dataset-images/gerhard/stack2/010.png"
+            },
+            {
+              "name": "切片 10",
+              "image": "/api/dataset-images/gerhard/stack2/011.png"
+            },
+            {
+              "name": "切片 11",
+              "image": "/api/dataset-images/gerhard/stack2/012.png"
+            },
+            {
+              "name": "切片 12",
+              "image": "/api/dataset-images/gerhard/stack2/013.png"
+            },
+            {
+              "name": "切片 13",
+              "image": "/api/dataset-images/gerhard/stack2/014.png"
+            },
+            {
+              "name": "切片 14",
+              "image": "/api/dataset-images/gerhard/stack2/015.png"
+            },
+            {
+              "name": "切片 15",
+              "image": "/api/dataset-images/gerhard/stack2/016.png"
+            },
+            {
+              "name": "切片 16",
+              "image": "/api/dataset-images/gerhard/stack2/017.png"
+            },
+            {
+              "name": "切片 17",
+              "image": "/api/dataset-images/gerhard/stack2/018.png"
+            },
+            {
+              "name": "切片 18",
+              "image": "/api/dataset-images/gerhard/stack2/019.png"
+            },
+            {
+              "name": "切片 19",
+              "image": "/api/dataset-images/gerhard/stack2/020.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

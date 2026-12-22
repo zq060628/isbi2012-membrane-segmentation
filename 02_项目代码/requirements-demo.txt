@@ -1,0 +1,5 @@
+-r requirements-train.txt
+fastapi==0.165.1
+uvicorn==0.55.0
+xgboost-cpu==3.2.0; sys_platform == "linux"
+xgboost==3.2.0; sys_platform != "linux"
